@@ -17,8 +17,8 @@ Dorset\
 BH17 7FJ
 
 **Richard Baldwyn**\
-richard@thefriendlyaccountants.co.uk\
-01202 048696
+Email: richard@thefriendlyaccountants.co.uk\
+Tel: 01202 048696
 
 ## Clarity Accounting
 https://www.clarityaccounting.co.uk
@@ -31,8 +31,8 @@ West Sussex\
 BN15 8AF
 
 **Chris Short**\
-accounts@clarityaccounting.ltd.uk\
-01403 782855
+Email: accounts@clarityaccounting.ltd.uk\
+Tel: 01403 782855
 
 ## Accounted For
 
@@ -45,8 +45,9 @@ Wales\
 CF24 2SA
 
 **Lee Eustace**\
-lee@accountedforltd.co.uk\
-02920 498800
+Email: lee@accountedforltd.co.uk\
+Tel: 02920 498800\
+Twitter: [@AccountedForLtd](https://twitter.com/AccountedForLtd)
 
 ## Wright Vigar
 https://www.wrightvigar.co.uk
@@ -57,8 +58,9 @@ Lincoln\
 LN1 1XG
 
 **Louise Lane**\
-louise.lane@wrightvigar.co.uk\
-01522 531341
+Email: louise.lane@wrightvigar.co.uk\
+Tel: 01522 531341\
+Twitter: [@wrightvigar](https://twitter.com/wrightvigar)
 
 ## Adrian Markey
 
@@ -70,8 +72,9 @@ Warrenpoint Co. Down\
 BT34 3HN
 
 **Adrian Markey**\
-info@adrianmarkey.com\
-028 417 52676
+Email: info@adrianmarkey.com\
+Tel: 028 417 52676\
+Twitter: [@adrianmarkey](https://twitter.com/adrianmarkey)
 
 ## Myna
 
@@ -84,8 +87,23 @@ Cheltenham\
 GL50 3PN
 
 **Joe David**\
-joe@mynaaccountants.co\
-01242 388584
+Email: joe@mynaaccountants.co\
+Tel: 01242 388584\
+Twitter: [@mynaaccountants](https://twitter.com/mynaaccountants)
+
+## By the Book Accountancy
+
+https://bythebookaccountancy.co.uk
+
+By the Book Accountancy Ltd\
+111 New Union Street\
+Coventry\
+CV1 2NT
+
+**Robin Thatcher**\
+Email: robin.thatcher@bythebookaccountancy.co.uk\
+Tel: 07730 204263\
+Twitter: [@Thesecretinves2](https://twitter.com/Thesecretinves2)
 
 ## Crypto Tax Geek
 
@@ -94,8 +112,9 @@ https://cryptotaxgeek.com
 London
 
 **Neeraj Nagarkatti**\
-info@cryptotaxgeek.com\
-07792 278842
+Email: info@cryptotaxgeek.com\
+Tel: 07792 278842\
+Twitter: [@CryptoTaxGeek](https://twitter.com/CryptoTaxGeek)
 
 ## Jaffer Accountancy
 
@@ -110,5 +129,6 @@ West Midlands\
 B15 1TR
 
 **Shabbar Jaffer**\
-info@jafferaccountancy.co.uk\
-0121 227 6277
+Email: info@jafferaccountancy.co.uk\
+Tel: 0121 227 6277\
+Twitter: [@Jaccountancy1](https://twitter.com/Jaccountancy1)
