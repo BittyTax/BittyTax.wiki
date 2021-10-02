@@ -38,6 +38,7 @@ Reddit: [u/krissaroth](https://www.reddit.com/user/krissaroth)
 ## Cryptax
 https://cryptax.uk
 
+Cryptax\
 Wirral\
 Merseyside
 
@@ -149,6 +150,7 @@ Twitter: [@Jaccountancy1](https://twitter.com/Jaccountancy1)
 
 https://www.taxtrends.org
 
+TaxAssist Accountants\
 563 Chiswick High Road\
 London\
 W4 3AY
@@ -157,3 +159,16 @@ W4 3AY
 Email: chiswick@taxassist.co.uk\
 Tel: 020 3397 1520\
 Twitter: [@taxtrends](https://twitter.com/taxtrends)
+
+## BKL
+
+https://www.bkl.co.uk
+
+Berg Kaprow Lewis LLP\
+35 Ballards Lane\
+London\
+N3 1XW
+
+**Geraint Jones**\
+Email: geraint.jones@bkl.co.uk\
+Tel: 020 8922 9354
