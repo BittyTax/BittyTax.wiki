@@ -132,3 +132,16 @@ B15 1TR
 Email: info@jafferaccountancy.co.uk\
 Tel: 0121 227 6277\
 Twitter: [@Jaccountancy1](https://twitter.com/Jaccountancy1)
+
+## TaxAssist Accountants
+
+https://www.taxtrends.org
+
+563 Chiswick High Road\
+London\
+W4 3AY
+
+**Franck Sidon**\
+Email: chiswick@taxassist.co.uk\
+Tel: 020 3397 1520\
+Twitter: [@taxtrends](https://twitter.com/taxtrends)
