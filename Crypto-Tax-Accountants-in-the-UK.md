@@ -32,7 +32,19 @@ BN15 8AF
 
 **Chris Short**\
 Email: accounts@clarityaccounting.ltd.uk\
-Tel: 01403 782855
+Tel: 01403 782855\
+Reddit: [u/krissaroth](https://www.reddit.com/user/krissaroth)
+
+## Cryptax
+https://cryptax.uk
+
+Wirral\
+Merseyside
+
+**Alex Jones**\
+Email: ajones@cryptax.uk\
+Tel: 0151 314 0250\
+Reddit: [u/Bo0oo0m](https://www.reddit.com/user/Bo0oo0m)
 
 ## Accounted For
 
