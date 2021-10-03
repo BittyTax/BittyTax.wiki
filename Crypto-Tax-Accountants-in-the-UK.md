@@ -156,7 +156,7 @@ London\
 W4 3AY
 
 **Franck Sidon**\
-Email: chiswick@taxassist.co.uk\
+Email: francksidon@taxassist.co.uk\
 Tel: 020 3397 1520\
 Twitter: [@taxtrends](https://twitter.com/taxtrends)
 
