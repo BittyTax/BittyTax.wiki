@@ -6,6 +6,20 @@ Please mention BittyTax when you connect as some give a referral fee which helps
 
 If you would like to be added to this list, or need your details updated, please [get in touch](mailto:hello@bitty.tax).
 
+## AFE Accountants (10% discount for BittyTax)
+https://www.afe-accountants.co.uk
+
+AFE Accountants Ltd\
+North London Business Park\
+Building 3\
+Oakleigh Road South\
+New Southgate\
+N11 1GN
+
+**Dogucan Akkaya**\
+Email: dogucan@afe-accountants.co.uk\
+Tel: 07930 630029
+
 ## The Friendly Accountants
 https://www.thefriendlyaccountants.co.uk
 
@@ -117,17 +131,6 @@ CV1 2NT
 Email: robin.thatcher@bythebookaccountancy.co.uk\
 Tel: 07730 204263\
 Twitter: [@Thesecretinves2](https://twitter.com/Thesecretinves2)
-
-## Crypto Tax Geek
-
-https://cryptotaxgeek.com
-
-London
-
-**Neeraj Nagarkatti**\
-Email: info@cryptotaxgeek.com\
-Tel: 07792 278842\
-Twitter: [@CryptoTaxGeek](https://twitter.com/CryptoTaxGeek)
 
 ## Jaffer Accountancy
 
