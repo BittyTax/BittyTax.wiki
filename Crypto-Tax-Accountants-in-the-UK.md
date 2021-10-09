@@ -2,9 +2,24 @@ This is a directory of all crypto tax specialist accountants in the UK.
 
 These accountants all specialise in Crypto, DeFi, NFTs, etc.
 
-Please mention BittyTax when you connect as some give a referral fee which helps to fund this project.
+Please mention "_BittyTax_" when you connect, we've negotiated some great discounts for new clients, and some give a referral fee which helps to fund this project!
 
 If you would like to be added to this list, or need your details updated, please [get in touch](mailto:hello@bitty.tax).
+
+## Myna (10% discount for BittyTax)
+
+https://www.mynaaccountants.co
+
+Myna Accountants Ltd\
+Formal House\
+60 St George's Pl\
+Cheltenham\
+GL50 3PN
+
+**Joe David**\
+Email: joe@mynaaccountants.co\
+Tel: 01242 388584\
+Twitter: [@mynaaccountants](https://twitter.com/mynaaccountants)
 
 ## AFE Accountants (10% discount for BittyTax)
 https://www.afe-accountants.co.uk
@@ -48,6 +63,17 @@ BN15 8AF
 Email: accounts@clarityaccounting.ltd.uk\
 Tel: 01403 782855\
 Reddit: [u/krissaroth](https://www.reddit.com/user/krissaroth)
+
+## Reece Procter (10% discount for BittyTax)
+
+Reece Procter\
+Independent Tax Advisor\
+West Midlands
+
+**Reece Procter**\
+Email: proctrx@gmail.com\
+Tel: 07816 502976\
+Reddit: [u/reeceprocter89](https://www.reddit.com/user/reeceprocter89)
 
 ## Cryptax
 https://cryptax.uk
@@ -102,21 +128,6 @@ BT34 3HN
 Email: info@adrianmarkey.com\
 Tel: 028 417 52676\
 Twitter: [@adrianmarkey](https://twitter.com/adrianmarkey)
-
-## Myna
-
-https://www.mynaaccountants.co
-
-Myna Accountants Ltd\
-Formal House\
-60 St George's Pl\
-Cheltenham\
-GL50 3PN
-
-**Joe David**\
-Email: joe@mynaaccountants.co\
-Tel: 01242 388584\
-Twitter: [@mynaaccountants](https://twitter.com/mynaaccountants)
 
 ## By the Book Accountancy
 
