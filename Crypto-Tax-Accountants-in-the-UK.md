@@ -115,6 +115,18 @@ Email: louise.lane@wrightvigar.co.uk\
 Tel: 01522 531341\
 Twitter: [@wrightvigar](https://twitter.com/wrightvigar)
 
+## Hawthorn Tax
+https://hawthorntax.co.uk
+
+Hawthorn Tax\
+8D Glenavon Court\
+Larkhall\
+ML9 2WA
+
+**Hyder Fattah**\
+Email: hyder@hawthorntax.co.uk\
+Tel: 0141 459 7969
+
 ## Adrian Markey
 
 https://adrianmarkey.com
