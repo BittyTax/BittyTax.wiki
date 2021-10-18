@@ -103,7 +103,7 @@ Tel: 02920 498800\
 Twitter: [@AccountedForLtd](https://twitter.com/AccountedForLtd)
 
 ## Wright Vigar
-https://www.wrightvigar.co.uk
+https://www.wrightvigar.co.uk/services/cryptoassets/
 
 Wright Vigar Ltd\
 15 Newland\
