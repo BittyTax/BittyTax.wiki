@@ -199,3 +199,17 @@ N3 1XW
 **Geraint Jones**\
 Email: geraint.jones@bkl.co.uk\
 Tel: 020 8922 9354
+
+### TaxGem
+
+http://www.taxgem.co.uk
+
+TaxGem Ltd\
+Units 11/12 Drumhead Road\
+Chorley North Business Park\
+Chorley\
+PR6 7BX
+
+**Steph Gemson**\
+Email: steph@taxgem.co.uk\
+Tel: 07860 777689
