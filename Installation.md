@@ -10,15 +10,15 @@
 
 Download the latest version of [Python](https://www.python.org/downloads/) and install as a custom installation.
 
-![PythonInstall](/images/PythonInstall.png)
+![PythonInstall](./images/PythonInstall.png)
 
 In the "Advanced Options" menu, make sure the "Add Python to environment variables" box is ticked.
 
-![PythonInstallAdvancedOptions](/images/PythonInstallAdvancedOptions.png)
+![PythonInstallAdvancedOptions](./images/PythonInstallAdvancedOptions.png)
 
 When the installation has completed, open the windows command prompt (cmd), and check what version of Python you have. 
 
-![CommandPrompt](/images/CommandPrompt.png)
+![CommandPrompt](./images/CommandPrompt.png)
 
 If Python is working correctly, follow the instructions to either install the [latest pip release](#install-pip-release) or the ["unreleased" version from GitHub](#install-unreleased-version-from-github).
 
