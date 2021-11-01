@@ -1,10 +1,8 @@
-# Operating Systems:
+# Step 1: Installing Python:
 
 * [Windows](#windows)
 * [macOS](#macos)
 * [Linux](#linux)
-
-----
 
 ## Windows
 
@@ -16,39 +14,41 @@ In the "Advanced Options" menu, make sure the "Add Python to environment variabl
 
 ![PythonInstallAdvancedOptions](./images/PythonInstallAdvancedOptions.png)
 
-When the installation has been completed, open the windows command prompt (cmd), and check what version of Python you have by typing --version. 
+When the installation has been completed, open the windows command prompt (cmd), and check what version of Python you have by typing `--version`. 
 
 ![CommandPrompt](./images/CommandPrompt.png)
 
-If you get a version number Python is working correctly. You can now follow the instructions to either install the [latest pip release](#install-pip-release) or the ["unreleased" version from GitHub](#install-unreleased-version-from-github).
+If you get a version number Python is working correctly. You can now follow the instructions below to either install the [latest pip release](#install-pip-release) or the ["unreleased" GitHub version](#install-unreleased-version-from-github) of BittyTax.
 
-The pip commands should also be entered via the windows command prompt (cmd), exclude the `$` prompt shown in the examples.
+The pip commands should also be entered via the windows command prompt (cmd), excluding the `$` prompt shown in the examples.
 
 ## macOS
 
-Follow these [instructions](https://docs.python-guide.org/starting/install3/osx/) to install Homebrew if not already installed.
+First, follow these [instructions](https://docs.python-guide.org/starting/install3/osx/) to install Homebrew if not already installed.
 
-Use Homebrew to install Python:
+Then, use Homebrew to install Python using the command:
 
 ```console
 $ brew install python
 ```
 
-Once installed, follow the instructions to either install the [latest pip release](#install-pip-release) or the ["unreleased" version from GitHub](#install-unreleased-version-from-github).
+Once Python is installed, follow the instructions below to either install the [latest pip release](#install-pip-release) or the ["unreleased" GitHub version](#install-unreleased-version-from-github) of BittyTax.
 
-For macOS use pip3 instead of pip.
+For macOS use the command `pip3` instead of `pip`.
 
 ## Linux
 
 Follow these [instructions](https://docs.python-guide.org/starting/install3/linux/) to install Python if not already installed.
 
-Once installed, follow the instructions to either install the [latest pip release](#install-pip-release) or the ["unreleased" version from GitHub](#install-unreleased-version-from-github).
+Once installed, follow the instructions below to either install the [latest pip release](#install-pip-release) or the ["unreleased" GitHub version](#install-unreleased-version-from-github) of BittyTax.
 
-On some Linux distributions the pip command is meant for Python 2 and pip3 is used for Python 3.
+On some Linux distributions, the `pip` command is meant for Python 2 and `pip3` is used for Python 3.
 
 ----
 
-## Install pip release
+# Step 2: Installing BittyTax
+
+## Installing pip release
 
 This will install the latest official release which has been fully tested and is recommended for new users.
 
@@ -58,7 +58,9 @@ This will install the latest official release which has been fully tested and is
 
 Once installed correctly all the BittyTax tools (`bittytax`, `bittytax_conv`, `bittytax_price`) should run from any location.
 
-## Install "unreleased" version from GitHub
+The pip commands should also be entered via the windows command prompt (cmd), excluding the `$` prompt shown in the examples.
+
+## Installing "unreleased" version from GitHub
 
 Installing the "unreleased" version from GitHub, you will be getting all the latest fixes and changes, but may not have been as throughly tested as an official release.
 
@@ -67,9 +69,7 @@ Download the [ZIP file](https://github.com/BittyTax/BittyTax/archive/master.zip)
 ```console
     $ pip install -e . 
 ```
-
-
-If installed successfully the "location:" retuned by the command below should point to your downloaded folder.
+Note the period symbol after the -e, this is also part of the command. If installed successfully the "location:" retuned by the command below should point to your downloaded folder.
 
 ```console
     $ pip show BittyTax
@@ -84,3 +84,5 @@ If you get problems you can try uninstalling first:
 ```
 
 You can check the [CHANGELOG](https://github.com/BittyTax/BittyTax/blob/master/CHANGELOG.md#unreleased) to see what changes are included in the "unreleased" version.
+
+The pip commands should also be entered via the windows command prompt (cmd), excluding the `$` prompt shown in the examples.
