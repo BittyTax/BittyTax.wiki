@@ -1,4 +1,4 @@
-### Operating Systems:
+# Operating Systems:
 
 * [Windows](#windows)
 * [macOS](#macos)
@@ -8,7 +8,7 @@
 
 ## Windows
 
-Download the latest version of [Python](https://www.python.org/downloads/) and install as a custom installation.
+Download the latest version of [Python](https://www.python.org/downloads/) and install selecting the "Customize installation" option.
 
 ![PythonInstall](./images/PythonInstall.png)
 
@@ -16,11 +16,11 @@ In the "Advanced Options" menu, make sure the "Add Python to environment variabl
 
 ![PythonInstallAdvancedOptions](./images/PythonInstallAdvancedOptions.png)
 
-When the installation has completed, open the windows command prompt (cmd), and check what version of Python you have. 
+When the installation has been completed, open the windows command prompt (cmd), and check what version of Python you have by typing --version. 
 
 ![CommandPrompt](./images/CommandPrompt.png)
 
-If Python is working correctly, follow the instructions to either install the [latest pip release](#install-pip-release) or the ["unreleased" version from GitHub](#install-unreleased-version-from-github).
+If you get a version number Python is working correctly. You can now follow the instructions to either install the [latest pip release](#install-pip-release) or the ["unreleased" version from GitHub](#install-unreleased-version-from-github).
 
 The pip commands should also be entered via the windows command prompt (cmd), exclude the `$` prompt shown in the examples.
 
