@@ -58,7 +58,7 @@ This will install the latest official release which has been fully tested and is
 
 Once installed correctly all the BittyTax tools (`bittytax`, `bittytax_conv`, `bittytax_price`) should run from any location.
 
-The pip commands should also be entered via the windows command prompt (cmd), excluding the `$` prompt shown in the examples.
+The pip commands should be entered excluding the `$` prompt shown in the examples.
 
 ## Installing "unreleased" version from GitHub
 
@@ -85,4 +85,4 @@ If you get problems you can try uninstalling first:
 
 You can check the [CHANGELOG](https://github.com/BittyTax/BittyTax/blob/master/CHANGELOG.md#unreleased) to see what changes are included in the "unreleased" version.
 
-The pip commands should also be entered via the windows command prompt (cmd), excluding the `$` prompt shown in the examples.
+The pip commands should be entered excluding the `$` prompt shown in the examples.
