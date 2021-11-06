@@ -21,6 +21,7 @@ The conversion tool `bittytax_conv` has full international support.
 * Any fiat values derived from the exported data files are converted into the local currency
 * The value headers in the output file indicate what currency has been used (i.e. "Buy Value in USD")
 
+Note, for some desktop wallets (Electrum, QT Wallet, etc) we assume local time is 'Europe/London', this would better defined as [config](https://github.com/BittyTax/BittyTax#config). Someone please raise issue for this :) 
 ## Price Tool
 
 The price tool `bittytax_price` has full international support.
