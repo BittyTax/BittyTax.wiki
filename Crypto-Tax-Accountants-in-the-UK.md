@@ -6,7 +6,7 @@ Please mention "_BittyTax_" when you connect, we've negotiated some great discou
 
 If you would like to be added to this list, or need your details updated, please [get in touch](mailto:hello@bitty.tax).
 
-## Myna (10% discount for BittyTax)
+## Myna (10% discount, quote BITTYTAX10)
 
 https://www.mynaaccountants.co
 
