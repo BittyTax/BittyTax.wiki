@@ -18,7 +18,7 @@ When the installation has been completed, open the windows command prompt (cmd),
 
 ![CommandPrompt](./images/CommandPrompt.png)
 
-If you get a version number Python is working correctly. You can now follow the instructions below to either install the [latest pip release](#install-pip-release) or the ["unreleased" GitHub version](#install-unreleased-version-from-github) of BittyTax.
+If you get a version number Python is working correctly. You can now follow the instructions below to either install the [latest pip release](#installing-pip-release) or the ["unreleased" GitHub version](#installing-unreleased-version-from-github) of BittyTax.
 
 The pip commands should also be entered via the windows command prompt (cmd), excluding the `$` prompt shown in the examples.
 
@@ -32,7 +32,7 @@ Then, use Homebrew to install Python using the command:
 $ brew install python
 ```
 
-Once Python is installed, follow the instructions below to either install the [latest pip release](#install-pip-release) or the ["unreleased" GitHub version](#install-unreleased-version-from-github) of BittyTax.
+Once Python is installed, follow the instructions below to either install the [latest pip release](#installing-pip-release) or the ["unreleased" GitHub version](#installing-unreleased-version-from-github) of BittyTax.
 
 For macOS use the command `pip3` instead of `pip`.
 
@@ -40,7 +40,7 @@ For macOS use the command `pip3` instead of `pip`.
 
 Follow these [instructions](https://docs.python-guide.org/starting/install3/linux/) to install Python if not already installed.
 
-Once installed, follow the instructions below to either install the [latest pip release](#install-pip-release) or the ["unreleased" GitHub version](#install-unreleased-version-from-github) of BittyTax.
+Once installed, follow the instructions below to either install the [latest pip release](#installing-pip-release) or the ["unreleased" GitHub version](#installing-unreleased-version-from-github) of BittyTax.
 
 On some Linux distributions, the `pip` command is meant for Python 2 and `pip3` is used for Python 3.
 
