@@ -1,0 +1,134 @@
+## Overview
+
+The BittyTaxAPI is a free service for current and historical foreign exchange rates published by the [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html). The reference rates are updated around 16:00 CET every working day.
+
+BittyTaxAPI was created in response to the discontinuation of a free, and usable service, by both RatesAPI and [ExchangeRatesAPI](https://exchangeratesapi.io).
+
+The rates returned by BittyTaxAPI are fully backwards compatible with those of RatesAPI and ExchangeRatesAPI, i.e. rounded to 10 decimal places.
+
+This API may evolve to support other functions in the future.
+
+## Uptime
+You can check the uptime of the BittyTaxAPI server [here](https://stats.uptimerobot.com/N1rpVcNGMw).
+
+## Support
+This API is only intended to be used by BittyTax. If you would like to use this API for another project, please [get in touch](mailto:hello@bitty.tax). 
+
+If you have problems, either the API response, or connectivity, please raise an [issue](https://github.com/BittyTax/BittyTax/issues) on GitHub or contact via [Discord].
+
+## API Endpoints
+
+### Supported Symbols
+
+Get a list of all the supported currencies.
+
+#### API Request:
+
+```console
+https://api.bitty.tax/v1/symbols
+```
+
+#### API Response:
+```
+{
+   "success":true,
+   "symbols":{
+      "AUD":"Australian Dollar",
+      "BGN":"Bulgarian Lev",
+      "BRL":"Brazilian Real",
+      "CAD":"Canadian Dollar",
+      [...]
+   }
+}
+```
+
+| Response | Description |
+| --- | --- |
+| success | True to false depending if API is successful or not. |
+| symbols | All supported currencies with their respective three-letter currency codes and names. |
+
+### Latest Rates 
+Get the latest foreign exchange rates.
+
+#### API Request:
+
+```console
+https://api.bitty.tax/v1/latest
+    ? base = USD
+    & symbols = GBP, EUR, CAD
+```
+
+| Parameter | Description |
+| --- | --- |
+| base | Currency code of your preferred base currency (default EUR). |
+| symbols | List of comma-separated currency codes to limit output (default ALL symbols). |
+
+#### API Response:
+
+```
+{
+   "success":true,
+   "base":"USD",
+   "date":"2021-11-10",
+   "rates":{
+      "CAD":1.243381208,
+      "EUR":0.865201592,
+      "GBP":0.7401626579
+   }
+}
+```
+
+| Response | Description |
+| --- | --- |
+| success | True to false depending if API is successful or not. |
+| base | Currency code of your preferred base currency (default EUR). |
+| date | The date for which the latest rates are for. |
+| rates | Exchange rate data for the currencies you have requested. |
+
+### Historical Rates
+
+Get historical rates for any day since 1999, date format must be YYYY-MM-DD.
+
+#### API Request:
+
+```console
+https://api.bitty.tax/v1/2021-07-31
+    ? base = USD
+    & symbols = GBP, EUR, CAD
+```
+
+| Parameter | Description |
+| --- | --- |
+| base | Currency code of your preferred base currency (default EUR). |
+| symbols | List of comma-separated currency codes to limit output (default ALL symbols). |
+
+#### API Response:
+
+```
+{
+   "success":true,
+   "base":"USD",
+   "date":"2021-07-30",
+   "rates":{
+      "CAD":1.243881928,
+      "EUR":0.8409721638,
+      "GBP":0.7160037003
+   }
+}
+```
+
+| Response | Description |
+| --- | --- |
+| success | True to false depending if API is successful or not. |
+| base | Currency code of your preferred base currency (default EUR). |
+| date | The date for which the historical rates are for. |
+| rates | Exchange rate data for the currencies you have requested. |
+
+## Donations
+If you would like to support the project and the hosting of this server, you can donate via [PayPal] or in [bitcoin]. All donations are gratefully received.
+
+Disclosure: All donations go to Nano Nano Ltd, the creator and maintainer of this project. Nano Nano Ltd is not a charity, or non-profit organisation.
+
+[Discord]: https://discord.gg/NHE3QFt
+[PayPal]: https://www.paypal.com/donate?hosted_button_id=HVBQW8TBEHXLC
+[bitcoin]: https://donate.bitty.tax
