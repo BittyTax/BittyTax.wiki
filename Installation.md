@@ -20,7 +20,7 @@ When the installation has been completed, open the windows command prompt (cmd),
 
 If you get a version number Python is working correctly. You can now follow the instructions below to either install the [latest pip release](#installing-pip-release) or the ["unreleased" GitHub version](#installing-unreleased-version-from-github) of BittyTax.
 
-The pip commands should also be entered via the windows command prompt (cmd), excluding the `$` prompt shown in the examples.
+The pip commands should also be entered via the windows command prompt (cmd) or windows terminal.
 
 ## macOS
 
@@ -34,7 +34,7 @@ $ brew install python
 
 Once Python is installed, follow the instructions below to either install the [latest pip release](#installing-pip-release) or the ["unreleased" GitHub version](#installing-unreleased-version-from-github) of BittyTax.
 
-For macOS use the command `pip3` instead of `pip`.
+Use the Terminal application to enter the commands, for macOS use `pip3` instead of `pip`.
 
 ## Linux
 
