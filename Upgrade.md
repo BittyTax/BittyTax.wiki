@@ -113,7 +113,7 @@ section104:   BTC=9.6672291 (+6) cost=£797.94 GBP (+£0.00 GBP) fees=£0.00 GBP
 If you have a very complex trading history, or getting a lot of warnings, you may want to change this config parameter to be the new default `False` (i.e. transfers excluded). In addition you will need to review all the transfers in your transaction records, see the "transfers excluded" [Integrity Check](https://github.com/BittyTax/BittyTax#integrity-check) for more information.
 
 ```
-# Include transfer transactions (i.e. 'deposit', 'withdrawal') in tax calculations.
+# Include transfer transactions (i.e. 'deposit', 'withdrawal') in tax calculations
 transfers_include: False
 ```
 
@@ -124,15 +124,15 @@ If you changed your config so that transfers are excluded (the default for v0.5.
 This allows you to treat transfer fees as disposals (the default for v0.5.x), instead of removing them from the pool at zero cost. This was the only option available in v0.4.x.
 
 ```
-# Transfer fee is a disposal
+# Transfer fees are a disposal
 transfer_fee_disposal: True
 ```
 
 If you want to retain how it worked in v.0.4.x, i.e. remove transfer fees from the pool at zero cost. Set the parameter to `False`. 
 
 ```
-# Transfer fee is a disposal
+# Transfer fees are a disposal
 transfer_fee_disposal: False
 ```
 
-See [transfer_fee_disposal](https://github.com/BittyTax/BittyTax#transfer-fee-disposal) in the README for more details, and discussion around the HMRC guidance.
+See [transfer_fee_disposal](https://github.com/BittyTax/BittyTax#transfer_fee_disposal) in the README for more details, and discussion around the HMRC guidance.
