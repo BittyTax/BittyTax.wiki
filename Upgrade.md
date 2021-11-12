@@ -135,4 +135,4 @@ If you want to retain how it worked in v.0.4.x, i.e. remove transfer fees from t
 transfer_fee_disposal: False
 ```
 
-See [transfer_fee_disposal](https://github.com/BittyTax/BittyTax#transfer-fee-disposal) in the README for more details, and discussion around the HMRC guidance.
+See [transfer_fee_disposal](https://github.com/BittyTax/BittyTax#transfer_fee_disposal) in the README for more details, and discussion around the HMRC guidance.
