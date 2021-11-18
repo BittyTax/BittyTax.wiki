@@ -2,8 +2,19 @@
 
 All the HMRC pooling examples provided in the cryptoassets manual (for both individuals and businesses) have been successfully tested and passed.
 
-* [Individual](#individual)
-* [Business](#business)
+### Individual
+  * [CRYPTO22251](#1-example-1---basic-section-104-pool-disposal)
+  * [CRYPTO22252](#2-example-2---application-of-the-same-day-rule)
+  * [CRYPTO22253](#3-example-3---application-of-the-30-day-rule)
+  * [CRYPTO22254](#4-example-4---interaction-of-same-day-rule-with-section-104-pool)
+  * [CRYPTO22255](#5-example-5---interaction-of-30-day-rule-with-section-104-pool)
+  * [CRYPTO22256](#6-example-6---interaction-of-same-day-rule-30-day-rule-and-section-104-pool)
+  * [CRYPTO22257](#7-example-7---disposal-of-tokens-to-acquire-different-tokens-crypto-to-crypto-exchange)
+  * [CRYPTO22280](#8-example---fees-satisfied-in-tokens)
+
+### Business
+  * [CRYPTO41350-1](#1-example-1)
+  * [CRYPTO41350-2](#2-example-2)
 
 ## Individual
 
@@ -265,6 +276,26 @@ section104:   TOKENH=12,000 (+2,000) cost=£3,846.67 GBP (+£540.00 GBP) fees=£
 section104: SELL Trade 12,000 TOKENH (=£2,430.00 GBP) 'CRYPTO22257' 2020-10-27T09:00:00 GMT '27 October 20XX – disposal of 12,000 token H (with a value of £2,400) for 900 token G (with a value of £2,430)' [TID:8.2]
 section104:   TOKENH=0 (-12,000) cost=£0.00 GBP (-£3,846.67 GBP) fees=£0.00 GBP (-£0.00 GBP)
 section104:   Disposal(section 104) gain=£-1,416.67 (proceeds=£2,430.00 - cost=£3,846.67 - fees=£0.00)
+```
+
+### 8. Example - Fees satisfied in tokens
+
+Test spec: [CRYPTO22280](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto22280) \
+Test transaction records: [CRYPTO22280.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO22280.xlsx) \
+Test results: [:heavy_check_mark:]
+
+```console
+pool same day transactions
+pool: SELL Trade 1,001 TOKEN (=£5,005.00 GBP) + fee=£5.00 GBP 'CRYPTO22280' 2020-08-01T10:00:00 BST 'Terri decides to sell 1,000 of the tokens for £5,000' [TID:3.1] (2)
+pool:   (SELL Trade 1,000 TOKEN (=£5,000.00 GBP) + fee=£5.00 GBP 'CRYPTO22280' 2020-08-01T10:00:00 BST 'Terri decides to sell 1,000 of the tokens for £5,000' [TID:3.1])
+pool:   (SELL Spend 1 TOKEN (=£5.00 GBP) 'CRYPTO22280' 2020-08-01T10:00:00 BST 'Terri decides to sell 1,000 of the tokens for £5,000' [TID:3.2])
+...
+process section 104
+section104: BUY Trade 10,000 TOKEN (=£20,000.00 GBP) 'CRYPTO22280' 2020-01-01T00:00:00 GMT 'Terri holds 10,000 tokens that she acquired for total cost of £20,000. ' [TID:2.1]
+section104:   TOKEN=10,000 (+10,000) cost=£20,000.00 GBP (+£20,000.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
+section104: SELL Trade 1,001 TOKEN (=£5,005.00 GBP) + fee=£5.00 GBP 'CRYPTO22280' 2020-08-01T10:00:00 BST 'Terri decides to sell 1,000 of the tokens for £5,000' [TID:3.1] (2)
+section104:   TOKEN=8,999 (-1,001) cost=£17,998.00 GBP (-£2,002.00 GBP) fees=£0.00 GBP (-£0.00 GBP)
+section104:   Disposal(section 104) gain=£2,998.00 (proceeds=£5,005.00 - cost=£2,002.00 - fees=£5.00)
 ```
 
 ## Business
