@@ -75,6 +75,21 @@ Email: proctrx@gmail.com\
 Tel: 07816 502976\
 Reddit: [u/reeceprocter89](https://www.reddit.com/user/reeceprocter89)
 
+## Alexander & Co
+
+https://alexander.co.uk
+
+Alexander & Co LLP\
+Centurion House\
+129 Deansgate\
+Manchester\
+Greater Manchester\
+M3 3WR
+
+Email: info@alexander.co.uk\
+Tel: 0161 832 4841\
+Twitter: [@alexandercoMCR](https://twitter.com/alexandercoMCR)
+
 ## Cryptax
 https://cryptax.uk
 
