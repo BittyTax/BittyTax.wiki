@@ -35,6 +35,16 @@ N11 1GN
 Email: dogucan@afe-accountants.co.uk\
 Tel: 07930 630029
 
+## Crypto Tax Geek (for UK-Overseas tax queries)
+https://cryptotaxgeek.com/
+
+London
+
+**Neeraj Nagarkatti**\
+Email: info@cryptotaxgeek.com\
+Tel/Whatsapp: +44 (0)7792 278 842\
+Twitter: https://twitter.com/CryptoTaxGeek
+
 ## The Friendly Accountants
 https://www.thefriendlyaccountants.co.uk
 
