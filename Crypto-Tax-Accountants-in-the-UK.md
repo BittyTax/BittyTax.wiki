@@ -38,7 +38,7 @@ Tel: 07930 630029
 ## Crypto Tax Geek (for UK-Overseas tax queries)
 https://cryptotaxgeek.com/
 
-London
+Bedford/London
 
 **Neeraj Nagarkatti**\
 Email: info@cryptotaxgeek.com\
