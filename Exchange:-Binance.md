@@ -9,6 +9,7 @@ Binance has many different export formats, some provide better data accurately t
 | Deposits (Fiat) | [Transaction History (Deposit History)](https://www.binance.com/en/my/wallet/history/deposit-fiat) |
 | Withdrawals (Fiat) | [Transaction History (Withdrawal History)](https://www.binance.com/en/my/wallet/history/withdraw-fiat) |
 | Spot Trades | [Trade History](https://www.binance.com/en/my/orders/exchange/usertrade) |
+| Conversions | [Convert History](https://www.binance.com/en/my/orders/convert/history) |
 | Margin Trades | *Not supported* | 
 | Distributions (Airdrops) | [Transaction History (Statements)](https://www.binance.com/en/my/wallet/history/all-crypto) |
 | BNB conversions | [Transaction History (Statements)](https://www.binance.com/en/my/wallet/history/all-crypto) |
@@ -54,13 +55,15 @@ For this reason, the statements format is only used for data which cannot be obt
 This includes:
 
 * Commissions for referrals
-* Distributions (Airdrops)
+* Distributions (i.e. Airdrops)
 * Earning/Staking
 * BNB Conversion
 
 All other data in the statements export will be ignored.
 
 On the [Transaction History](https://www.binance.com/en/my/wallet/history/all-crypto) page, click the "Generate all statements" link. Then from the pop-up window, select the required Range, and click 'Generate'. The Account and Coin options should be kept as default, which is 'All'.  Statements can only be exported in 3 month ranges.
+
+Note: Not all distributions are Airdrops, some distributions are negative so instead will be represented as a Spend, it is important that you review these and recategorise them according.
 
 When the report is ready, you can download it from the same location. The report will be available for 7 days.
 
