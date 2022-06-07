@@ -144,10 +144,9 @@ Twitter: [@wrightvigar](https://twitter.com/wrightvigar)
 https://hawthorntax.co.uk
 
 Hawthorn Tax\
-8D Glenavon Court\
-Larkhall\
-Glasgow\
-ML9 2WA
+20-23 Woodside Place \
+Glasgow \
+G3 7QL
 
 **Hyder Fattah**\
 Email: hyder@hawthorntax.co.uk\
