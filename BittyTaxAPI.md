@@ -85,7 +85,7 @@ https://api.bitty.tax/v1/latest
 | date | The date for which the latest rates are for. |
 | rates | Exchange rate data for the currencies you have requested. |
 
-### Historical Rates
+### Historical Rates (Day)
 
 Get historical rates for any day since 1999, date format must be YYYY-MM-DD.
 
@@ -123,6 +123,59 @@ https://api.bitty.tax/v1/2021-07-31
 | base | Currency code of your preferred base currency (default EUR). |
 | date | The date for which the historical rates are for. |
 | rates | Exchange rate data for the currencies you have requested. |
+
+### Historical Rates (Time Period)
+
+Get historical daily rates for a time period of your choice, with a maximum of 31 days.
+
+#### API Request:
+
+```console
+https://api.bitty.tax/v1/history
+    ? start_at = 2022-01-03
+    & end_at = 2022-01-04
+    & base = USD
+    & symbols = GBP, EUR, CAD
+```
+
+| Parameter | Description |
+| --- | --- |
+| start_at | The start date of your preferred time period. |
+| end_at | The end date of your preferred time period. |
+| base | Currency code of your preferred base currency (default EUR). |
+| symbols | List of comma-separated currency codes to limit output (default ALL symbols). |
+
+#### API Response:
+
+```
+{
+   "success":true,
+   "base":"USD",
+   "rates":{
+      "2022-01-03":{
+         "CAD":1.269925143,
+         "EUR":0.8806693087,
+         "GBP":0.7409511229
+      },
+      "2022-01-04":{
+         "CAD":1.275113042,
+         "EUR":0.8866034223,
+         "GBP":0.7413600496
+      },
+      "2022-01-05":{
+         "CAD":1.272108844,
+         "EUR":0.8834702712,
+         "GBP":0.7381040728
+      }
+   }
+}
+```
+
+| Response | Description |
+| --- | --- |
+| success | True to false depending if API is successful or not. |
+| base | Currency code of your preferred base currency (default EUR). |
+| rates | Exchange rate data for the dates and currencies you have requested. |
 
 ## Donations
 If you would like to support the project and the hosting of this server, you can donate via [PayPal] or in [bitcoin]. All donations are gratefully received.
