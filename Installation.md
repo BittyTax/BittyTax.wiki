@@ -64,18 +64,23 @@ The pip commands should be entered excluding the `$` prompt shown in the example
 
 Installing the "unreleased" version from GitHub, you will be getting all the latest fixes and changes, but may not have been as throughly tested as an official release.
 
-Download the [ZIP file](https://github.com/BittyTax/BittyTax/archive/master.zip), unzip, and from within the folder containing the setup.py file, install using:
+Install via the ZIP archive:
 
 ```console
-    $ pip install -e . 
+    $ pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/master.zip
 ```
-Note the period symbol after the -e, this is also part of the command. If installed successfully the "location:" retuned by the command below should point to your downloaded folder.
+
+Alternatively, if you have `git` installed, install using:
+
+```console
+    $ pip install git+https://github.com/BittyTax/BittyTax
+```
+
+Check the new version has been installed successfully:
 
 ```console
     $ pip show BittyTax
 ```
-
-The GitHub version may have the same version number as the latest pip release. 
 
 If you get problems you can try uninstalling first:
 
