@@ -1,6 +1,6 @@
 ## Upgrading
 
-To upgrade to the latest official release:
+To upgrade to the latest stable release:
 
 ```console
     $ pip install --upgrade BittyTax
@@ -12,12 +12,17 @@ Check you have the correct new version installed:
 
 ```console
     $ bittytax --version
-    bittytax v0.5.0
+    bittytax v0.5.1
 ```
+## Upgrading from version 0.5.0
+
+The `Lost` transaction type was incorrectly performing the buy-back before the sell, resulting in a loss for only half of the purchase cost. If you have used this transaction type previously we recommend you re-generate your tax reports to ensure the capital gains disposal is for the full cost of the lost asset.
+
+All changes are detailed in the [CHANGELOG](https://github.com/BittyTax/BittyTax/blob/master/CHANGELOG.md#version-051-2023-04-04).
 
 ## Upgrading from version 0.4.x
 
-Below is a list of the important changes to be aware when upgrading to v0.5.x. All changes are detailed in the [CHANGELOG](https://github.com/BittyTax/BittyTax/blob/master/CHANGELOG.md). 
+Below is a list of the important changes to be aware when upgrading to v0.5.x. All changes are detailed in the [CHANGELOG](https://github.com/BittyTax/BittyTax/blob/master/CHANGELOG.md#version-050-beta-2021-11-11).
 
 ### Transaction Notes
 
@@ -39,7 +44,7 @@ If you have used this transaction type previously, we recommend you re-generate 
 
 ### New Config
 
-Changes have been made to the [default](https://github.com/BittyTax/BittyTax/blob/master/bittytax/config/bittytax.conf) config file.
+Changes have been made to the [default](https://github.com/BittyTax/BittyTax/blob/master/src/bittytax/config/bittytax.conf) config file.
 
 This new config is only installed for new installations of Bittytax, if you upgraded, you will have to make these changes manually.
 
