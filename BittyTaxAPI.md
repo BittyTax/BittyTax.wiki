@@ -11,9 +11,10 @@ This API may evolve to support other functions in the future.
 ## Uptime
 You can check the uptime of the BittyTaxAPI server [here](https://stats.uptimerobot.com/N1rpVcNGMw).
 
-## Support
-This API is only intended to be used by BittyTax. If you would like to use this API for another project, please [get in touch](mailto:hello@bitty.tax). 
+## License
+You are granted license to use this API server for personal use only. If you would like a license to use it for commercial purposes, please [get in touch](mailto:hello@bitty.tax).
 
+## Support
 If you have problems, either the API response, or connectivity, please raise an [issue](https://github.com/BittyTax/BittyTax/issues) on GitHub or contact via [Discord].
 
 ## API Endpoints
@@ -178,7 +179,7 @@ https://api.bitty.tax/v1/history
 | rates | Exchange rate data for the dates and currencies you have requested. |
 
 ## Donations
-If you would like to support the project and the hosting of this server, you can donate via [PayPal] or in [bitcoin]. All donations are gratefully received.
+If you would like to support the BittyTax project and the hosting of this API server, please consider [sponsoring](https://github.com/sponsors/BittyTax) us. You can also donate via [PayPal] or in [bitcoin]. All donations are gratefully received.
 
 Disclosure: All donations go to Nano Nano Ltd, the creator and maintainer of this project. Nano Nano Ltd is not a charity, or non-profit organisation.
 
