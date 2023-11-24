@@ -1,5 +1,4 @@
 ## Overview
-
 Binance has many different export formats, some provide better data accurately than others. Unfortunately there is not one report which covers everything.
 
 | Data | Source | 
@@ -17,7 +16,6 @@ Binance has many different export formats, some provide better data accurately t
 | Commissions (Referrals) | [Transaction History (Statements)](https://www.binance.com/en/my/wallet/history/all-crypto) |
 
 ## Deposits/Withdrawals
-
 The transaction history for deposits/withdrawals can only be exported in 3 month ranges.
 
 On the [Transaction History](https://www.binance.com/en/my/wallet/history) page, first select the 'Crypto' or 'Fiat' menu button.
@@ -72,4 +70,8 @@ When the report is ready, you can download it from the same location. The report
 ### BNB Convert
 When converting dust (small balances) to BNB, do each token one at the time.
 
-This makes life easier, so the parser can automatically turn these into trades. Otherwise the parser will leave the BNB Buy Quantities blank, as it doesn't know how to split the total BNB amount across the different converted tokens. You will have to populate them manually, using data from the [website](https://www.binance.com/en/my/wallet/history/bnbconvert). The website only holds 3 months worth of data.
+This makes life easier, so the parser can automatically turn these into trades. Otherwise the parser will leave the BNB Buy Quantities blank, as it doesn't know how to split the total BNB amount across the different converted tokens.
+
+You will then have to populate these BNB amounts manually, using data from their [website](https://www.binance.com/en/my/wallet/history/bnbconvert). Beware the website only holds data for 3 months.
+
+If the convert data is no longer available, you can use the [binance_multi_bnb_split_even](https://github.com/BittyTax/BittyTax#binance_multi_bnb_split_even) config parameter. Setting this parameter to `True` will instruct the [Conversion Tool](https://github.com/BittyTax/BittyTax#conversion-tool) to evenly split the BNB amount across each token converted.
