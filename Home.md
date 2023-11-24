@@ -5,4 +5,5 @@ Welcome to the BittyTax wiki!
 * [BittyTax Upgrade](https://github.com/BittyTax/BittyTax/wiki/Upgrade)
 * [HMRC Example Test Cases](https://github.com/BittyTax/BittyTax/wiki/HMRC-Example-Test-Cases)
 * [BittyTaxAPI](https://github.com/BittyTax/BittyTax/wiki/BittyTaxAPI) (foreign exchange rates)
+* [Data Source API Status Pages](https://github.com/BittyTax/BittyTax/wiki/API-Status)
 * [International Support](https://github.com/BittyTax/BittyTax/wiki/International-Support)
