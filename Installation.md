@@ -49,7 +49,7 @@ On some Linux distributions, the `pip` command is meant for Python 2 and `pip3` 
 This will install the latest official release which has been fully tested and is recommended for new users.
 
 ```console
-    pip install BittyTax
+pip install BittyTax
 ```
 
 Once installed correctly all the BittyTax tools (`bittytax`, `bittytax_conv`, `bittytax_price`) should run from within any directory.
@@ -60,25 +60,25 @@ Installing the "unreleased" version from GitHub, you will be getting all the lat
 Install via the ZIP archive:
 
 ```console
-    pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/master.zip
+pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/master.zip
 ```
 
 Alternatively, if you have `git` installed, install using:
 
 ```console
-    pip install git+https://github.com/BittyTax/BittyTax
+pip install git+https://github.com/BittyTax/BittyTax
 ```
 
 Check the new version has been installed successfully:
 
 ```console
-    pip show BittyTax
+pip show BittyTax
 ```
 
 If you get problems you can try uninstalling first:
 
 ```console
-    pip uninstall BittyTax
+pip uninstall BittyTax
 ```
 
 Check the [CHANGELOG](https://github.com/BittyTax/BittyTax/blob/master/CHANGELOG.md#unreleased) to see what changes are included in the "unreleased" version.
