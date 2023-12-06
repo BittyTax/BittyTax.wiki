@@ -50,6 +50,11 @@ Test spec: [CRYPTO22252](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-m
 Test transaction records: [CRYPTO22252.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO22252.xlsx) \
 Test results: [:heavy_check_mark:]
 ```console
+pool same day transactions
+pool: SELL Trade 1,500 TOKENB (=£1,400.00 GBP) 'CRYPTO22252' 2020-06-23T20:00:00 BST '<pooled>' [TID:3.2] (2)
+pool:   (SELL Trade 1,000 TOKENB (=£800.00 GBP) 'CRYPTO22252' 2020-06-23T11:00:00 BST 'Morning – he disposes of 1,000 token B for £800.' [TID:3.2])
+pool:   (SELL Trade 500 TOKENB (=£600.00 GBP) 'CRYPTO22252' 2020-06-23T20:00:00 BST 'Evening – he disposes of 500 token B for £600.' [TID:5.2])
+...
 match same day transactions
 match: BUY Trade 1,600 TOKENB (=£1,000.00 GBP) 'CRYPTO22252' 2020-06-23T16:00:00 BST 'Afternoon – he acquires 1,600 token B for £1,000.' [TID:4.1]
 match: SELL Trade 1,500 TOKENB (=£1,400.00 GBP) 'CRYPTO22252' 2020-06-23T20:00:00 BST '<pooled>' [TID:3.2] (2)
