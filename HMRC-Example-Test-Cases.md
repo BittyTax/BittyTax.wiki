@@ -29,11 +29,15 @@ Test transaction records: [CRYPTO22251.xlsx](https://github.com/BittyTax/BittyTa
 Test results: [:heavy_check_mark:]
 ```console
 process section 104
+section104: //BUY* Deposit 126,000 GBP 'CRYPTO22251' 2020-01-01T00:00:00 GMT [TID:1.1] <- transfer
+section104: //SELL Trade 1,000 GBP (=£1,000.00 GBP) 'CRYPTO22251' 2020-01-01T00:00:00 GMT 'Victoria bought 100 token A for £1,000.' [TID:2.2] <- fiat
+section104: //SELL Trade 125,000 GBP (=£125,000.00 GBP) 'CRYPTO22251' 2020-09-18T01:00:00 BST 'On 18 September 20XX Victoria bought a further 50 token A for £125,000.' [TID:3.2] <- fiat
+section104: //BUY Trade 300,000 GBP (=£300,000.00 GBP) 'CRYPTO22251' 2020-12-01T00:00:00 GMT 'On 1 December 20XX Victoria sells 50 of her token A for £300,000.' [TID:4.1] <- fiat
 section104: BUY Trade 100 TOKENA (=£1,000.00 GBP) 'CRYPTO22251' 2020-01-01T00:00:00 GMT 'Victoria bought 100 token A for £1,000.' [TID:2.1]
 section104:   TOKENA=100 (+100) cost=£1,000.00 GBP (+£1,000.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
 section104: BUY Trade 50 TOKENA (=£125,000.00 GBP) 'CRYPTO22251' 2020-09-18T01:00:00 BST 'On 18 September 20XX Victoria bought a further 50 token A for £125,000.' [TID:3.1]
 section104:   TOKENA=150 (+50) cost=£126,000.00 GBP (+£125,000.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
-section104: SELL Trade 50 TOKENA (=£300,000.00 GBP) 'CRYPTO22251' 2020-12-01T00:00:00 GMT 'On 1 December 20XX Victoria sells 50 of her token A for £300,000.' [TID:4.1]
+section104: SELL Trade 50 TOKENA (=£300,000.00 GBP) 'CRYPTO22251' 2020-12-01T00:00:00 GMT 'On 1 December 20XX Victoria sells 50 of her token A for £300,000.' [TID:4.2]
 section104:   TOKENA=100 (-50) cost=£84,000.00 GBP (-£42,000.00 GBP) fees=£0.00 GBP (-£0.00 GBP)
 section104:   Disposal(section 104) gain=£258,000.00 (proceeds=£300,000.00 - cost=£42,000.00 - fees=£0.00)
 ```
@@ -48,18 +52,23 @@ Test results: [:heavy_check_mark:]
 ```console
 match same day transactions
 match: BUY Trade 1,600 TOKENB (=£1,000.00 GBP) 'CRYPTO22252' 2020-06-23T16:00:00 BST 'Afternoon – he acquires 1,600 token B for £1,000.' [TID:4.1]
-match: SELL Trade 1,500 TOKENB (=£1,400.00 GBP) 'CRYPTO22252' 2020-06-23T20:00:00 BST '<pooled>' [TID:3.1] (2)
-match:   split: BUY Trade 1,500 TOKENB (=£937.50 GBP) 'CRYPTO22252' 2020-06-23T16:00:00 BST 'Afternoon – he acquires 1,600 token B for £1,000.' [TID:4.2]
-match:   split: BUY Trade 100 TOKENB (=£62.50 GBP) 'CRYPTO22252' 2020-06-23T16:00:00 BST 'Afternoon – he acquires 1,600 token B for £1,000.' [TID:4.3]
+match: SELL Trade 1,500 TOKENB (=£1,400.00 GBP) 'CRYPTO22252' 2020-06-23T20:00:00 BST '<pooled>' [TID:3.2] (2)
+match:   split: BUY Trade 1,500 TOKENB (=£937.50 GBP) 'CRYPTO22252' 2020-06-23T16:00:00 BST 'Afternoon – he acquires 1,600 token B for £1,000.' [TID:4.3]
+match:   split: BUY Trade 100 TOKENB (=£62.50 GBP) 'CRYPTO22252' 2020-06-23T16:00:00 BST 'Afternoon – he acquires 1,600 token B for £1,000.' [TID:4.4]
 match:   Disposal(same day) gain=£462.50 (proceeds=£1,400.00 - cost=£937.50 - fees=£0.00)
 ...
 process section 104
+section104: //BUY* Deposit 500 GBP 'CRYPTO22252' 2020-01-01T00:00:00 GMT [TID:1.1] <- transfer
+section104: //SELL Trade 500 GBP (=£500.00 GBP) 'CRYPTO22252' 2020-01-01T00:00:00 GMT 'Martyn holds 5,000 token B in a section 104 pool.' [TID:2.2] <- fiat
+section104: //BUY Trade 800 GBP (=£800.00 GBP) 'CRYPTO22252' 2020-06-23T11:00:00 BST 'Morning – he disposes of 1,000 token B for £800.' [TID:3.1] <- fiat
+section104: //SELL Trade 1,000 GBP (=£1,000.00 GBP) 'CRYPTO22252' 2020-06-23T16:00:00 BST 'Afternoon – he acquires 1,600 token B for £1,000.' [TID:4.2] <- fiat
+section104: //BUY Trade 600 GBP (=£600.00 GBP) 'CRYPTO22252' 2020-06-23T20:00:00 BST 'Evening – he disposes of 500 token B for £600.' [TID:5.1] <- fiat
 section104: BUY Trade 5,000 TOKENB (=£500.00 GBP) 'CRYPTO22252' 2020-01-01T00:00:00 GMT 'Martyn holds 5,000 token B in a section 104 pool.' [TID:2.1]
 section104:   TOKENB=5,000 (+5,000) cost=£500.00 GBP (+£500.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
-section104: //BUY Trade 1,500 TOKENB (=£937.50 GBP) 'CRYPTO22252' 2020-06-23T16:00:00 BST 'Afternoon – he acquires 1,600 token B for £1,000.' [TID:4.2] <- matched
-section104: BUY Trade 100 TOKENB (=£62.50 GBP) 'CRYPTO22252' 2020-06-23T16:00:00 BST 'Afternoon – he acquires 1,600 token B for £1,000.' [TID:4.3]
+section104: //BUY Trade 1,500 TOKENB (=£937.50 GBP) 'CRYPTO22252' 2020-06-23T16:00:00 BST 'Afternoon – he acquires 1,600 token B for £1,000.' [TID:4.3] <- matched
+section104: BUY Trade 100 TOKENB (=£62.50 GBP) 'CRYPTO22252' 2020-06-23T16:00:00 BST 'Afternoon – he acquires 1,600 token B for £1,000.' [TID:4.4]
 section104:   TOKENB=5,100 (+100) cost=£562.50 GBP (+£62.50 GBP) fees=£0.00 GBP (+£0.00 GBP)
-section104: //SELL Trade 1,500 TOKENB (=£1,400.00 GBP) 'CRYPTO22252' 2020-06-23T20:00:00 BST '<pooled>' [TID:3.1] (2) <- matched
+section104: //SELL Trade 1,500 TOKENB (=£1,400.00 GBP) 'CRYPTO22252' 2020-06-23T20:00:00 BST '<pooled>' [TID:3.2] (2) <- matched
 ```
 
 ### 3. Example 3 - application of the 30 day rule
@@ -71,39 +80,46 @@ Test transaction records: [CRYPTO22253.xlsx](https://github.com/BittyTax/BittyTa
 Test results: [:heavy_check_mark:]
 ```console
 match bed & breakfast transactions
-match: SELL Trade 1,000 TOKENC (=£400.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.1]
+match: SELL Trade 1,000 TOKENC (=£400.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.2]
 match: BUY Trade 700 TOKENC (=£175.00 GBP) 'CRYPTO22253' 2020-04-21T01:00:00 BST 'On 21 April 20XX Rachel acquires 700 token C for £175.' [TID:5.1]
-match:   split: SELL Trade 700 TOKENC (=£280.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.2]
-match:   split: SELL Trade 300 TOKENC (=£120.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.3]
+match:   split: SELL Trade 700 TOKENC (=£280.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.3]
+match:   split: SELL Trade 300 TOKENC (=£120.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.4]
 match:   Disposal(bed & breakfast) gain=£105.00 (proceeds=£280.00 - cost=£175.00 - fees=£0.00)
-match: SELL Trade 300 TOKENC (=£120.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.3]
+match: SELL Trade 300 TOKENC (=£120.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.4]
 match: BUY Trade 500 TOKENC (=£100.00 GBP) 'CRYPTO22253' 2020-04-28T01:00:00 BST 'On 28 April 20XX Rachel acquires 500 token C for £100.' [TID:6.1]
-match:   split: BUY Trade 300 TOKENC (=£60.00 GBP) 'CRYPTO22253' 2020-04-28T01:00:00 BST 'On 28 April 20XX Rachel acquires 500 token C for £100.' [TID:6.2]
-match:   split: BUY Trade 200 TOKENC (=£40.00 GBP) 'CRYPTO22253' 2020-04-28T01:00:00 BST 'On 28 April 20XX Rachel acquires 500 token C for £100.' [TID:6.3]
+match:   split: BUY Trade 300 TOKENC (=£60.00 GBP) 'CRYPTO22253' 2020-04-28T01:00:00 BST 'On 28 April 20XX Rachel acquires 500 token C for £100.' [TID:6.3]
+match:   split: BUY Trade 200 TOKENC (=£40.00 GBP) 'CRYPTO22253' 2020-04-28T01:00:00 BST 'On 28 April 20XX Rachel acquires 500 token C for £100.' [TID:6.4]
 match:   Disposal(bed & breakfast) gain=£60.00 (proceeds=£120.00 - cost=£60.00 - fees=£0.00)
-match: SELL Trade 500 TOKENC (=£150.00 GBP) 'CRYPTO22253' 2020-04-20T01:00:00 BST 'On 20 April 20XX Rachel disposes of 500 token C for £150.' [TID:4.1]
-match: BUY Trade 200 TOKENC (=£40.00 GBP) 'CRYPTO22253' 2020-04-28T01:00:00 BST 'On 28 April 20XX Rachel acquires 500 token C for £100.' [TID:6.3]
-match:   split: SELL Trade 200 TOKENC (=£60.00 GBP) 'CRYPTO22253' 2020-04-20T01:00:00 BST 'On 20 April 20XX Rachel disposes of 500 token C for £150.' [TID:4.2]
-match:   split: SELL Trade 300 TOKENC (=£90.00 GBP) 'CRYPTO22253' 2020-04-20T01:00:00 BST 'On 20 April 20XX Rachel disposes of 500 token C for £150.' [TID:4.3]
+match: SELL Trade 500 TOKENC (=£150.00 GBP) 'CRYPTO22253' 2020-04-20T01:00:00 BST 'On 20 April 20XX Rachel disposes of 500 token C for £150.' [TID:4.2]
+match: BUY Trade 200 TOKENC (=£40.00 GBP) 'CRYPTO22253' 2020-04-28T01:00:00 BST 'On 28 April 20XX Rachel acquires 500 token C for £100.' [TID:6.4]
+match:   split: SELL Trade 200 TOKENC (=£60.00 GBP) 'CRYPTO22253' 2020-04-20T01:00:00 BST 'On 20 April 20XX Rachel disposes of 500 token C for £150.' [TID:4.3]
+match:   split: SELL Trade 300 TOKENC (=£90.00 GBP) 'CRYPTO22253' 2020-04-20T01:00:00 BST 'On 20 April 20XX Rachel disposes of 500 token C for £150.' [TID:4.4]
 match:   Disposal(bed & breakfast) gain=£20.00 (proceeds=£60.00 - cost=£40.00 - fees=£0.00)
-match: SELL Trade 300 TOKENC (=£90.00 GBP) 'CRYPTO22253' 2020-04-20T01:00:00 BST 'On 20 April 20XX Rachel disposes of 500 token C for £150.' [TID:4.3]
+match: SELL Trade 300 TOKENC (=£90.00 GBP) 'CRYPTO22253' 2020-04-20T01:00:00 BST 'On 20 April 20XX Rachel disposes of 500 token C for £150.' [TID:4.4]
 match: BUY Trade 500 TOKENC (=£150.00 GBP) 'CRYPTO22253' 2020-05-01T01:00:00 BST 'On 1 May 20XX Rachel acquires 500 token C for £150.' [TID:7.1]
-match:   split: BUY Trade 300 TOKENC (=£90.00 GBP) 'CRYPTO22253' 2020-05-01T01:00:00 BST 'On 1 May 20XX Rachel acquires 500 token C for £150.' [TID:7.2]
-match:   split: BUY Trade 200 TOKENC (=£60.00 GBP) 'CRYPTO22253' 2020-05-01T01:00:00 BST 'On 1 May 20XX Rachel acquires 500 token C for £150.' [TID:7.3]
+match:   split: BUY Trade 300 TOKENC (=£90.00 GBP) 'CRYPTO22253' 2020-05-01T01:00:00 BST 'On 1 May 20XX Rachel acquires 500 token C for £150.' [TID:7.3]
+match:   split: BUY Trade 200 TOKENC (=£60.00 GBP) 'CRYPTO22253' 2020-05-01T01:00:00 BST 'On 1 May 20XX Rachel acquires 500 token C for £150.' [TID:7.4]
 match:   Disposal(bed & breakfast) gain=£0.00 (proceeds=£90.00 - cost=£90.00 - fees=£0.00)
 ...
 process section 104
+section104: //BUY* Deposit 1,000 GBP 'CRYPTO22253' 2020-01-01T00:00:00 GMT [TID:1.1] <- transfer
+section104: //SELL Trade 1,000 GBP (=£1,000.00 GBP) 'CRYPTO22253' 2020-01-01T00:00:00 GMT 'Rachel holds 2,000 token C in a section 104 pool. ' [TID:2.2] <- fiat
+section104: //BUY Trade 400 GBP (=£400.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.1] <- fiat
+section104: //BUY Trade 150 GBP (=£150.00 GBP) 'CRYPTO22253' 2020-04-20T01:00:00 BST 'On 20 April 20XX Rachel disposes of 500 token C for £150.' [TID:4.1] <- fiat
+section104: //SELL Trade 175 GBP (=£175.00 GBP) 'CRYPTO22253' 2020-04-21T01:00:00 BST 'On 21 April 20XX Rachel acquires 700 token C for £175.' [TID:5.2] <- fiat
+section104: //SELL Trade 100 GBP (=£100.00 GBP) 'CRYPTO22253' 2020-04-28T01:00:00 BST 'On 28 April 20XX Rachel acquires 500 token C for £100.' [TID:6.2] <- fiat
+section104: //SELL Trade 150 GBP (=£150.00 GBP) 'CRYPTO22253' 2020-05-01T01:00:00 BST 'On 1 May 20XX Rachel acquires 500 token C for £150.' [TID:7.2] <- fiat
 section104: BUY Trade 2,000 TOKENC (=£1,000.00 GBP) 'CRYPTO22253' 2020-01-01T00:00:00 GMT 'Rachel holds 2,000 token C in a section 104 pool. ' [TID:2.1]
 section104:   TOKENC=2,000 (+2,000) cost=£1,000.00 GBP (+£1,000.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
-section104: //SELL Trade 700 TOKENC (=£280.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.2] <- matched
-section104: //SELL Trade 300 TOKENC (=£120.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.3] <- matched
-section104: //SELL Trade 200 TOKENC (=£60.00 GBP) 'CRYPTO22253' 2020-04-20T01:00:00 BST 'On 20 April 20XX Rachel disposes of 500 token C for £150.' [TID:4.2] <- matched
-section104: //SELL Trade 300 TOKENC (=£90.00 GBP) 'CRYPTO22253' 2020-04-20T01:00:00 BST 'On 20 April 20XX Rachel disposes of 500 token C for £150.' [TID:4.3] <- matched
+section104: //SELL Trade 700 TOKENC (=£280.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.3] <- matched
+section104: //SELL Trade 300 TOKENC (=£120.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.4] <- matched
+section104: //SELL Trade 200 TOKENC (=£60.00 GBP) 'CRYPTO22253' 2020-04-20T01:00:00 BST 'On 20 April 20XX Rachel disposes of 500 token C for £150.' [TID:4.3] <- matched
+section104: //SELL Trade 300 TOKENC (=£90.00 GBP) 'CRYPTO22253' 2020-04-20T01:00:00 BST 'On 20 April 20XX Rachel disposes of 500 token C for £150.' [TID:4.4] <- matched
 section104: //BUY Trade 700 TOKENC (=£175.00 GBP) 'CRYPTO22253' 2020-04-21T01:00:00 BST 'On 21 April 20XX Rachel acquires 700 token C for £175.' [TID:5.1] <- matched
-section104: //BUY Trade 300 TOKENC (=£60.00 GBP) 'CRYPTO22253' 2020-04-28T01:00:00 BST 'On 28 April 20XX Rachel acquires 500 token C for £100.' [TID:6.2] <- matched
-section104: //BUY Trade 200 TOKENC (=£40.00 GBP) 'CRYPTO22253' 2020-04-28T01:00:00 BST 'On 28 April 20XX Rachel acquires 500 token C for £100.' [TID:6.3] <- matched
-section104: //BUY Trade 300 TOKENC (=£90.00 GBP) 'CRYPTO22253' 2020-05-01T01:00:00 BST 'On 1 May 20XX Rachel acquires 500 token C for £150.' [TID:7.2] <- matched
-section104: BUY Trade 200 TOKENC (=£60.00 GBP) 'CRYPTO22253' 2020-05-01T01:00:00 BST 'On 1 May 20XX Rachel acquires 500 token C for £150.' [TID:7.3]
+section104: //BUY Trade 300 TOKENC (=£60.00 GBP) 'CRYPTO22253' 2020-04-28T01:00:00 BST 'On 28 April 20XX Rachel acquires 500 token C for £100.' [TID:6.3] <- matched
+section104: //BUY Trade 200 TOKENC (=£40.00 GBP) 'CRYPTO22253' 2020-04-28T01:00:00 BST 'On 28 April 20XX Rachel acquires 500 token C for £100.' [TID:6.4] <- matched
+section104: //BUY Trade 300 TOKENC (=£90.00 GBP) 'CRYPTO22253' 2020-05-01T01:00:00 BST 'On 1 May 20XX Rachel acquires 500 token C for £150.' [TID:7.3] <- matched
+section104: BUY Trade 200 TOKENC (=£60.00 GBP) 'CRYPTO22253' 2020-05-01T01:00:00 BST 'On 1 May 20XX Rachel acquires 500 token C for £150.' [TID:7.4]
 section104:   TOKENC=2,200 (+200) cost=£1,060.00 GBP (+£60.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
 ```
 
@@ -121,23 +137,31 @@ pool:   (BUY Trade 4,000 TOKEND (=£320.00 GBP) 'CRYPTO22254' 2020-01-31T10:00:0
 pool:   (BUY Trade 1,000 TOKEND (=£75.00 GBP) 'CRYPTO22254' 2020-01-31T11:00:00 GMT 'Acquisition of 1,000 token D for £75.' [TID:5.1])
 pool:   (BUY Trade 1,000 TOKEND (=£70.00 GBP) 'CRYPTO22254' 2020-01-31T12:00:00 GMT 'Acquisition of 1,000 token D for £70.' [TID:6.1])
 pool:   (BUY Trade 500 TOKEND (=£35.00 GBP) 'CRYPTO22254' 2020-01-31T14:00:00 GMT 'Acquisition of 500 token D for £35.' [TID:8.1])
-pool: SELL Trade 7,000 TOKEND (=£642.00 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT '<pooled>' [TID:3.1] (2)
-pool:   (SELL Trade 5,000 TOKEND (=£500.00 GBP) 'CRYPTO22254' 2020-01-31T09:00:00 GMT 'Disposal of 5,000 token D for £500.' [TID:3.1])
-pool:   (SELL Trade 2,000 TOKEND (=£142.00 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT 'Disposal of 2,000 token D for £142.' [TID:7.1])
+pool: SELL Trade 7,000 TOKEND (=£642.00 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT '<pooled>' [TID:3.2] (2)
+pool:   (SELL Trade 5,000 TOKEND (=£500.00 GBP) 'CRYPTO22254' 2020-01-31T09:00:00 GMT 'Disposal of 5,000 token D for £500.' [TID:3.2])
+pool:   (SELL Trade 2,000 TOKEND (=£142.00 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT 'Disposal of 2,000 token D for £142.' [TID:7.2])
 ...
 match same day transactions
 match: BUY Trade 6,500 TOKEND (=£500.00 GBP) 'CRYPTO22254' 2020-01-31T10:00:00 GMT '<pooled>' [TID:4.1] (4)
-match: SELL Trade 7,000 TOKEND (=£642.00 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT '<pooled>' [TID:3.1] (2)
-match:   split: SELL Trade 6,500 TOKEND (=£596.14 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT '<pooled>' [TID:3.2] (2)
-match:   split: SELL Trade 500 TOKEND (=£45.86 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT '<pooled>' [TID:3.3] (2)
+match: SELL Trade 7,000 TOKEND (=£642.00 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT '<pooled>' [TID:3.2] (2)
+match:   split: SELL Trade 6,500 TOKEND (=£596.14 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT '<pooled>' [TID:3.3] (2)
+match:   split: SELL Trade 500 TOKEND (=£45.86 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT '<pooled>' [TID:3.4] (2)
 match:   Disposal(same day) gain=£96.14 (proceeds=£596.14 - cost=£500.00 - fees=£0.00)
 ...
 process section 104
+section104: //BUY* Deposit 1,000 GBP 'CRYPTO22254' 2020-01-01T00:00:00 GMT [TID:1.1] <- transfer
+section104: //SELL Trade 1,000 GBP (=£1,000.00 GBP) 'CRYPTO22254' 2020-01-01T00:00:00 GMT 'Daniel holds 8,000 token D in a section 104 pool.' [TID:2.2] <- fiat
+section104: //BUY Trade 500 GBP (=£500.00 GBP) 'CRYPTO22254' 2020-01-31T09:00:00 GMT 'Disposal of 5,000 token D for £500.' [TID:3.1] <- fiat
+section104: //SELL Trade 320 GBP (=£320.00 GBP) 'CRYPTO22254' 2020-01-31T10:00:00 GMT 'Acquisition of 4,000 token D for £320.' [TID:4.2] <- fiat
+section104: //SELL Trade 75 GBP (=£75.00 GBP) 'CRYPTO22254' 2020-01-31T11:00:00 GMT 'Acquisition of 1,000 token D for £75.' [TID:5.2] <- fiat
+section104: //SELL Trade 70 GBP (=£70.00 GBP) 'CRYPTO22254' 2020-01-31T12:00:00 GMT 'Acquisition of 1,000 token D for £70.' [TID:6.2] <- fiat
+section104: //BUY Trade 142 GBP (=£142.00 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT 'Disposal of 2,000 token D for £142.' [TID:7.1] <- fiat
+section104: //SELL Trade 35 GBP (=£35.00 GBP) 'CRYPTO22254' 2020-01-31T14:00:00 GMT 'Acquisition of 500 token D for £35.' [TID:8.2] <- fiat
 section104: BUY Trade 8,000 TOKEND (=£1,000.00 GBP) 'CRYPTO22254' 2020-01-01T00:00:00 GMT 'Daniel holds 8,000 token D in a section 104 pool.' [TID:2.1]
 section104:   TOKEND=8,000 (+8,000) cost=£1,000.00 GBP (+£1,000.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
 section104: //BUY Trade 6,500 TOKEND (=£500.00 GBP) 'CRYPTO22254' 2020-01-31T10:00:00 GMT '<pooled>' [TID:4.1] (4) <- matched
-section104: //SELL Trade 6,500 TOKEND (=£596.14 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT '<pooled>' [TID:3.2] (2) <- matched
-section104: SELL Trade 500 TOKEND (=£45.86 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT '<pooled>' [TID:3.3] (2)
+section104: //SELL Trade 6,500 TOKEND (=£596.14 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT '<pooled>' [TID:3.3] (2) <- matched
+section104: SELL Trade 500 TOKEND (=£45.86 GBP) 'CRYPTO22254' 2020-01-31T13:00:00 GMT '<pooled>' [TID:3.4] (2)
 section104:   TOKEND=7,500 (-500) cost=£937.50 GBP (-£62.50 GBP) fees=£0.00 GBP (-£0.00 GBP)
 section104:   Disposal(section 104) gain=£-16.64 (proceeds=£45.86 - cost=£62.50 - fees=£0.00)
 ```
@@ -151,17 +175,21 @@ Test transaction records: [CRYPTO22255.xlsx](https://github.com/BittyTax/BittyTa
 Test results: [:heavy_check_mark:]
 ```console
 match bed & breakfast transactions
-match: SELL Trade 4,000 TOKENE (=£160,000.00 GBP) 'CRYPTO22255' 2020-08-30T10:00:00 BST 'On 30 August 20XX Melanie sells 4,000 token E for £160,000.' [TID:3.1]
+match: SELL Trade 4,000 TOKENE (=£160,000.00 GBP) 'CRYPTO22255' 2020-08-30T10:00:00 BST 'On 30 August 20XX Melanie sells 4,000 token E for £160,000.' [TID:3.2]
 match: BUY Trade 500 TOKENE (=£17,500.00 GBP) 'CRYPTO22255' 2020-09-11T11:00:00 BST 'Then on 11 September 20XX Melanie buys 500 token E for £17,500.' [TID:4.1]
-match:   split: SELL Trade 500 TOKENE (=£20,000.00 GBP) 'CRYPTO22255' 2020-08-30T10:00:00 BST 'On 30 August 20XX Melanie sells 4,000 token E for £160,000.' [TID:3.2]
-match:   split: SELL Trade 3,500 TOKENE (=£140,000.00 GBP) 'CRYPTO22255' 2020-08-30T10:00:00 BST 'On 30 August 20XX Melanie sells 4,000 token E for £160,000.' [TID:3.3]
+match:   split: SELL Trade 500 TOKENE (=£20,000.00 GBP) 'CRYPTO22255' 2020-08-30T10:00:00 BST 'On 30 August 20XX Melanie sells 4,000 token E for £160,000.' [TID:3.3]
+match:   split: SELL Trade 3,500 TOKENE (=£140,000.00 GBP) 'CRYPTO22255' 2020-08-30T10:00:00 BST 'On 30 August 20XX Melanie sells 4,000 token E for £160,000.' [TID:3.4]
 match:   Disposal(bed & breakfast) gain=£2,500.00 (proceeds=£20,000.00 - cost=£17,500.00 - fees=£0.00)
 ...
 process section 104
+section104: //BUY* Deposit 200,000 GBP 'CRYPTO22255' 2020-01-01T00:00:00 GMT [TID:1.1] <- transfer
+section104: //SELL Trade 200,000 GBP (=£200,000.00 GBP) 'CRYPTO22255' 2020-01-01T00:00:00 GMT 'Melanie holds 14,000 token E in a section 104 pool.' [TID:2.2] <- fiat
+section104: //BUY Trade 160,000 GBP (=£160,000.00 GBP) 'CRYPTO22255' 2020-08-30T10:00:00 BST 'On 30 August 20XX Melanie sells 4,000 token E for £160,000.' [TID:3.1] <- fiat
+section104: //SELL Trade 17,500 GBP (=£17,500.00 GBP) 'CRYPTO22255' 2020-09-11T11:00:00 BST 'Then on 11 September 20XX Melanie buys 500 token E for £17,500.' [TID:4.2] <- fiat
 section104: BUY Trade 14,000 TOKENE (=£200,000.00 GBP) 'CRYPTO22255' 2020-01-01T00:00:00 GMT 'Melanie holds 14,000 token E in a section 104 pool.' [TID:2.1]
 section104:   TOKENE=14,000 (+14,000) cost=£200,000.00 GBP (+£200,000.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
-section104: //SELL Trade 500 TOKENE (=£20,000.00 GBP) 'CRYPTO22255' 2020-08-30T10:00:00 BST 'On 30 August 20XX Melanie sells 4,000 token E for £160,000.' [TID:3.2] <- matched
-section104: SELL Trade 3,500 TOKENE (=£140,000.00 GBP) 'CRYPTO22255' 2020-08-30T10:00:00 BST 'On 30 August 20XX Melanie sells 4,000 token E for £160,000.' [TID:3.3]
+section104: //SELL Trade 500 TOKENE (=£20,000.00 GBP) 'CRYPTO22255' 2020-08-30T10:00:00 BST 'On 30 August 20XX Melanie sells 4,000 token E for £160,000.' [TID:3.3] <- matched
+section104: SELL Trade 3,500 TOKENE (=£140,000.00 GBP) 'CRYPTO22255' 2020-08-30T10:00:00 BST 'On 30 August 20XX Melanie sells 4,000 token E for £160,000.' [TID:3.4]
 section104:   TOKENE=10,500 (-3,500) cost=£150,000.00 GBP (-£50,000.00 GBP) fees=£0.00 GBP (-£0.00 GBP)
 section104:   Disposal(section 104) gain=£90,000.00 (proceeds=£140,000.00 - cost=£50,000.00 - fees=£0.00)
 section104: //BUY Trade 500 TOKENE (=£17,500.00 GBP) 'CRYPTO22255' 2020-09-11T11:00:00 BST 'Then on 11 September 20XX Melanie buys 500 token E for £17,500.' [TID:4.1] <- matched
@@ -177,35 +205,42 @@ Test results: [:heavy_check_mark:]
 ```console
 match same day transactions
 match: BUY Trade 10,000 TOKENF (=£45,000.00 GBP) 'CRYPTO22256' 2020-07-31T10:00:00 BST '31 July 20XX – acquisition of 10,000 token F for £45,000.' [TID:3.1]
-match: SELL Trade 30,000 TOKENF (=£150,000.00 GBP) 'CRYPTO22256' 2020-07-31T11:00:00 BST '31 July 20XX – disposal of 30,000 token F for £150,000.' [TID:4.1]
-match:   split: SELL Trade 10,000 TOKENF (=£50,000.00 GBP) 'CRYPTO22256' 2020-07-31T11:00:00 BST '31 July 20XX – disposal of 30,000 token F for £150,000.' [TID:4.2]
-match:   split: SELL Trade 20,000 TOKENF (=£100,000.00 GBP) 'CRYPTO22256' 2020-07-31T11:00:00 BST '31 July 20XX – disposal of 30,000 token F for £150,000.' [TID:4.3]
+match: SELL Trade 30,000 TOKENF (=£150,000.00 GBP) 'CRYPTO22256' 2020-07-31T11:00:00 BST '31 July 20XX – disposal of 30,000 token F for £150,000.' [TID:4.2]
+match:   split: SELL Trade 10,000 TOKENF (=£50,000.00 GBP) 'CRYPTO22256' 2020-07-31T11:00:00 BST '31 July 20XX – disposal of 30,000 token F for £150,000.' [TID:4.3]
+match:   split: SELL Trade 20,000 TOKENF (=£100,000.00 GBP) 'CRYPTO22256' 2020-07-31T11:00:00 BST '31 July 20XX – disposal of 30,000 token F for £150,000.' [TID:4.4]
 match:   Disposal(same day) gain=£5,000.00 (proceeds=£50,000.00 - cost=£45,000.00 - fees=£0.00)
 ...
 match bed & breakfast transactions
-match: SELL Trade 20,000 TOKENF (=£100,000.00 GBP) 'CRYPTO22256' 2020-07-31T11:00:00 BST '31 July 20XX – disposal of 30,000 token F for £150,000.' [TID:4.3]
+match: SELL Trade 20,000 TOKENF (=£100,000.00 GBP) 'CRYPTO22256' 2020-07-31T11:00:00 BST '31 July 20XX – disposal of 30,000 token F for £150,000.' [TID:4.4]
 match: BUY Trade 50,000 TOKENF (=£225,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.1]
-match:   split: BUY Trade 20,000 TOKENF (=£90,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.2]
-match:   split: BUY Trade 30,000 TOKENF (=£135,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.3]
+match:   split: BUY Trade 20,000 TOKENF (=£90,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.3]
+match:   split: BUY Trade 30,000 TOKENF (=£135,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.4]
 match:   Disposal(bed & breakfast) gain=£10,000.00 (proceeds=£100,000.00 - cost=£90,000.00 - fees=£0.00)
-match: SELL Trade 20,000 TOKENF (=£100,000.00 GBP) 'CRYPTO22256' 2020-08-05T10:00:00 BST '5 August 20XX – disposal of 20,000 token F for £100,000.' [TID:5.1]
-match: BUY Trade 30,000 TOKENF (=£135,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.3]
-match:   split: BUY Trade 20,000 TOKENF (=£90,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.4]
-match:   split: BUY Trade 10,000 TOKENF (=£45,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.5]
+match: SELL Trade 20,000 TOKENF (=£100,000.00 GBP) 'CRYPTO22256' 2020-08-05T10:00:00 BST '5 August 20XX – disposal of 20,000 token F for £100,000.' [TID:5.2]
+match: BUY Trade 30,000 TOKENF (=£135,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.4]
+match:   split: BUY Trade 20,000 TOKENF (=£90,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.5]
+match:   split: BUY Trade 10,000 TOKENF (=£45,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.6]
 match:   Disposal(bed & breakfast) gain=£10,000.00 (proceeds=£100,000.00 - cost=£90,000.00 - fees=£0.00)
 ...
 process section 104
+section104: //BUY* Deposit 345,000 GBP 'CRYPTO22256' 2020-01-01T00:00:00 GMT [TID:1.1] <- transfer
+section104: //SELL Trade 300,000 GBP (=£300,000.00 GBP) 'CRYPTO22256' 2020-01-01T00:00:00 GMT 'Gulferaz holds 100,000 token F in a section 104 pool.' [TID:2.2] <- fiat
+section104: //SELL Trade 45,000 GBP (=£45,000.00 GBP) 'CRYPTO22256' 2020-07-31T10:00:00 BST '31 July 20XX – acquisition of 10,000 token F for £45,000.' [TID:3.2] <- fiat
+section104: //BUY Trade 150,000 GBP (=£150,000.00 GBP) 'CRYPTO22256' 2020-07-31T11:00:00 BST '31 July 20XX – disposal of 30,000 token F for £150,000.' [TID:4.1] <- fiat
+section104: //BUY Trade 100,000 GBP (=£100,000.00 GBP) 'CRYPTO22256' 2020-08-05T10:00:00 BST '5 August 20XX – disposal of 20,000 token F for £100,000.' [TID:5.1] <- fiat
+section104: //SELL Trade 225,000 GBP (=£225,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.2] <- fiat
+section104: //BUY Trade 150,000 GBP (=£150,000.00 GBP) 'CRYPTO22256' 2020-08-07T10:00:00 BST '7 August 20XX – disposal of 100,000 token F for £150,000.' [TID:7.1] <- fiat
 section104: BUY Trade 100,000 TOKENF (=£300,000.00 GBP) 'CRYPTO22256' 2020-01-01T00:00:00 GMT 'Gulferaz holds 100,000 token F in a section 104 pool.' [TID:2.1]
 section104:   TOKENF=100,000 (+100,000) cost=£300,000.00 GBP (+£300,000.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
 section104: //BUY Trade 10,000 TOKENF (=£45,000.00 GBP) 'CRYPTO22256' 2020-07-31T10:00:00 BST '31 July 20XX – acquisition of 10,000 token F for £45,000.' [TID:3.1] <- matched
-section104: //SELL Trade 10,000 TOKENF (=£50,000.00 GBP) 'CRYPTO22256' 2020-07-31T11:00:00 BST '31 July 20XX – disposal of 30,000 token F for £150,000.' [TID:4.2] <- matched
-section104: //SELL Trade 20,000 TOKENF (=£100,000.00 GBP) 'CRYPTO22256' 2020-07-31T11:00:00 BST '31 July 20XX – disposal of 30,000 token F for £150,000.' [TID:4.3] <- matched
-section104: //SELL Trade 20,000 TOKENF (=£100,000.00 GBP) 'CRYPTO22256' 2020-08-05T10:00:00 BST '5 August 20XX – disposal of 20,000 token F for £100,000.' [TID:5.1] <- matched
-section104: //BUY Trade 20,000 TOKENF (=£90,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.2] <- matched
-section104: //BUY Trade 20,000 TOKENF (=£90,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.4] <- matched
-section104: BUY Trade 10,000 TOKENF (=£45,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.5]
+section104: //SELL Trade 10,000 TOKENF (=£50,000.00 GBP) 'CRYPTO22256' 2020-07-31T11:00:00 BST '31 July 20XX – disposal of 30,000 token F for £150,000.' [TID:4.3] <- matched
+section104: //SELL Trade 20,000 TOKENF (=£100,000.00 GBP) 'CRYPTO22256' 2020-07-31T11:00:00 BST '31 July 20XX – disposal of 30,000 token F for £150,000.' [TID:4.4] <- matched
+section104: //SELL Trade 20,000 TOKENF (=£100,000.00 GBP) 'CRYPTO22256' 2020-08-05T10:00:00 BST '5 August 20XX – disposal of 20,000 token F for £100,000.' [TID:5.2] <- matched
+section104: //BUY Trade 20,000 TOKENF (=£90,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.3] <- matched
+section104: //BUY Trade 20,000 TOKENF (=£90,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.5] <- matched
+section104: BUY Trade 10,000 TOKENF (=£45,000.00 GBP) 'CRYPTO22256' 2020-08-06T10:00:00 BST '6 August 20XX – acquisition of 50,000 token F for £225,000.' [TID:6.6]
 section104:   TOKENF=110,000 (+10,000) cost=£345,000.00 GBP (+£45,000.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
-section104: SELL Trade 100,000 TOKENF (=£150,000.00 GBP) 'CRYPTO22256' 2020-08-07T10:00:00 BST '7 August 20XX – disposal of 100,000 token F for £150,000.' [TID:7.1]
+section104: SELL Trade 100,000 TOKENF (=£150,000.00 GBP) 'CRYPTO22256' 2020-08-07T10:00:00 BST '7 August 20XX – disposal of 100,000 token F for £150,000.' [TID:7.2]
 section104:   TOKENF=10,000 (-100,000) cost=£31,363.64 GBP (-£313,636.36 GBP) fees=£0.00 GBP (-£0.00 GBP)
 section104:   Disposal(section 104) gain=£-163,636.36 (proceeds=£150,000.00 - cost=£313,636.36 - fees=£0.00)
 ```
@@ -251,6 +286,8 @@ match:   split: BUY Trade 2,000 TOKENH (=£540.00 GBP) 'CRYPTO22257' 2020-09-16T
 match:   Disposal(bed & breakfast) gain=£18.00 (proceeds=£558.00 - cost=£540.00 - fees=£0.00)
 ...
 process section 104
+section104: //BUY* Deposit 300,000 GBP 'CRYPTO22257' 2020-01-01T00:00:00 GMT [TID:1.1] <- transfer
+section104: //SELL Trade 300,000 GBP (=£300,000.00 GBP) 'CRYPTO22257' 2020-01-01T00:00:00 GMT 'Elina holds 100,000 token G in a section 104 pool.' [TID:2.2] <- fiat
 section104: BUY Trade 100,000 TOKENG (=£300,000.00 GBP) 'CRYPTO22257' 2020-01-01T00:00:00 GMT 'Elina holds 100,000 token G in a section 104 pool.' [TID:2.1]
 section104:   TOKENG=100,000 (+100,000) cost=£300,000.00 GBP (+£300,000.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
 section104: //BUY Trade 600 TOKENG (=£1,700.00 GBP) 'CRYPTO22257' 2020-08-31T11:00:00 BST '31 August 20XX – disposal of 5,000 token H (with a value of £1,700) for 600 token G (with a value of £1,920)' [TID:4.1] <- matched
@@ -286,14 +323,17 @@ Test results: [:heavy_check_mark:]
 
 ```console
 pool same day transactions
-pool: SELL Trade 1,001 TOKEN (=£5,005.00 GBP) + fee=£5.00 GBP 'CRYPTO22280' 2020-08-01T10:00:00 BST 'Terri decides to sell 1,000 of the tokens for £5,000' [TID:3.1] (2)
-pool:   (SELL Trade 1,000 TOKEN (=£5,000.00 GBP) + fee=£5.00 GBP 'CRYPTO22280' 2020-08-01T10:00:00 BST 'Terri decides to sell 1,000 of the tokens for £5,000' [TID:3.1])
-pool:   (SELL Spend 1 TOKEN (=£5.00 GBP) 'CRYPTO22280' 2020-08-01T10:00:00 BST 'Terri decides to sell 1,000 of the tokens for £5,000' [TID:3.2])
+pool: SELL Trade 1,001 TOKEN (=£5,005.00 GBP) + fee=£5.00 GBP 'CRYPTO22280' 2020-08-01T10:00:00 BST 'Terri decides to sell 1,000 of the tokens for £5,000. The transaction requires that she pays a fee of 0.1% of what she is selling, i.e. 1 token.' [TID:3.2] (2)
+pool:   (SELL Trade 1,000 TOKEN (=£5,000.00 GBP) + fee=£5.00 GBP 'CRYPTO22280' 2020-08-01T10:00:00 BST 'Terri decides to sell 1,000 of the tokens for £5,000. The transaction requires that she pays a fee of 0.1% of what she is selling, i.e. 1 token.' [TID:3.2])
+pool:   (SELL Spend 1 TOKEN (=£5.00 GBP) 'CRYPTO22280' 2020-08-01T10:00:00 BST 'Terri decides to sell 1,000 of the tokens for £5,000. The transaction requires that she pays a fee of 0.1% of what she is selling, i.e. 1 token.' [TID:3.3])
 ...
 process section 104
+section104: //BUY* Deposit 20,000 GBP 'CRYPTO22280' 2020-01-01T00:00:00 GMT [TID:1.1] <- transfer
+section104: //SELL Trade 20,000 GBP (=£20,000.00 GBP) 'CRYPTO22280' 2020-01-01T00:00:00 GMT 'Terri holds 10,000 tokens that she acquired for total cost of £20,000. ' [TID:2.2] <- fiat
+section104: //BUY Trade 5,000 GBP (=£5,000.00 GBP) 'CRYPTO22280' 2020-08-01T10:00:00 BST 'Terri decides to sell 1,000 of the tokens for £5,000. The transaction requires that she pays a fee of 0.1% of what she is selling, i.e. 1 token.' [TID:3.1] <- fiat
 section104: BUY Trade 10,000 TOKEN (=£20,000.00 GBP) 'CRYPTO22280' 2020-01-01T00:00:00 GMT 'Terri holds 10,000 tokens that she acquired for total cost of £20,000. ' [TID:2.1]
 section104:   TOKEN=10,000 (+10,000) cost=£20,000.00 GBP (+£20,000.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
-section104: SELL Trade 1,001 TOKEN (=£5,005.00 GBP) + fee=£5.00 GBP 'CRYPTO22280' 2020-08-01T10:00:00 BST 'Terri decides to sell 1,000 of the tokens for £5,000' [TID:3.1] (2)
+section104: SELL Trade 1,001 TOKEN (=£5,005.00 GBP) + fee=£5.00 GBP 'CRYPTO22280' 2020-08-01T10:00:00 BST 'Terri decides to sell 1,000 of the tokens for £5,000. The transaction requires that she pays a fee of 0.1% of what she is selling, i.e. 1 token.' [TID:3.2] (2)
 section104:   TOKEN=8,999 (-1,001) cost=£17,998.00 GBP (-£2,002.00 GBP) fees=£0.00 GBP (-£0.00 GBP)
 section104:   Disposal(section 104) gain=£2,998.00 (proceeds=£5,005.00 - cost=£2,002.00 - fees=£5.00)
 ```
@@ -310,11 +350,15 @@ Test results: [:heavy_check_mark:]
 
 ```console
 process section 104
+section104: //BUY* Deposit 126,000 GBP 'CRYPTO41350-1' 2016-01-01T00:00:00 GMT [TID:1.1] <- transfer
+section104: //SELL Trade 1,000 GBP (=£1,000.00 GBP) 'CRYPTO41350-1' 2016-01-01T00:00:00 GMT 'V Ltd bought 100 token A for £1,000.' [TID:2.2] <- fiat
+section104: //SELL Trade 125,000 GBP (=£125,000.00 GBP) 'CRYPTO41350-1' 2017-01-01T00:00:00 GMT 'A year later V Ltd bought a further 50 token A for £125,000.' [TID:3.2] <- fiat
+section104: //BUY Trade 300,000 GBP (=£300,000.00 GBP) 'CRYPTO41350-1' 2020-09-04T01:00:00 BST 'A few years later V Ltd sells 50 of its token A for £300,000. ' [TID:4.1] <- fiat
 section104: BUY Trade 100 TOKENA (=£1,000.00 GBP) 'CRYPTO41350-1' 2016-01-01T00:00:00 GMT 'V Ltd bought 100 token A for £1,000.' [TID:2.1]
 section104:   TOKENA=100 (+100) cost=£1,000.00 GBP (+£1,000.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
 section104: BUY Trade 50 TOKENA (=£125,000.00 GBP) 'CRYPTO41350-1' 2017-01-01T00:00:00 GMT 'A year later V Ltd bought a further 50 token A for £125,000.' [TID:3.1]
 section104:   TOKENA=150 (+50) cost=£126,000.00 GBP (+£125,000.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
-section104: SELL Trade 50 TOKENA (=£300,000.00 GBP) 'CRYPTO41350-1' 2020-09-04T01:00:00 BST 'A few years later V Ltd sells 50 of its token A for £300,000. ' [TID:4.1]
+section104: SELL Trade 50 TOKENA (=£300,000.00 GBP) 'CRYPTO41350-1' 2020-09-04T01:00:00 BST 'A few years later V Ltd sells 50 of its token A for £300,000. ' [TID:4.2]
 section104:   TOKENA=100 (-50) cost=£84,000.00 GBP (-£42,000.00 GBP) fees=£0.00 GBP (-£0.00 GBP)
 section104:   Disposal(section 104) gain=£258,000.00 (proceeds=£300,000.00 - cost=£42,000.00 - fees=£0.00)
 ```
@@ -328,17 +372,21 @@ Test results: [:heavy_check_mark:]
 ```console
 match ten day transactions
 match: BUY Trade 500 TOKENA (=£17,500.00 GBP) 'CRYPTO41350-2' 2020-08-30T01:00:00 BST 'On 30 August 2018 M Ltd buys 500 token B for £17,500.' [TID:3.1]
-match: SELL Trade 4,000 TOKENA (=£160,000.00 GBP) 'CRYPTO41350-2' 2020-09-04T01:00:00 BST 'Then on 4 September 2018 M Ltd sells 4,000 tokens B for £160,000.' [TID:4.1]
-match:   split: SELL Trade 500 TOKENA (=£20,000.00 GBP) 'CRYPTO41350-2' 2020-09-04T01:00:00 BST 'Then on 4 September 2018 M Ltd sells 4,000 tokens B for £160,000.' [TID:4.2]
-match:   split: SELL Trade 3,500 TOKENA (=£140,000.00 GBP) 'CRYPTO41350-2' 2020-09-04T01:00:00 BST 'Then on 4 September 2018 M Ltd sells 4,000 tokens B for £160,000.' [TID:4.3]
+match: SELL Trade 4,000 TOKENA (=£160,000.00 GBP) 'CRYPTO41350-2' 2020-09-04T01:00:00 BST 'Then on 4 September 2018 M Ltd sells 4,000 tokens B for £160,000.' [TID:4.2]
+match:   split: SELL Trade 500 TOKENA (=£20,000.00 GBP) 'CRYPTO41350-2' 2020-09-04T01:00:00 BST 'Then on 4 September 2018 M Ltd sells 4,000 tokens B for £160,000.' [TID:4.3]
+match:   split: SELL Trade 3,500 TOKENA (=£140,000.00 GBP) 'CRYPTO41350-2' 2020-09-04T01:00:00 BST 'Then on 4 September 2018 M Ltd sells 4,000 tokens B for £160,000.' [TID:4.4]
 match:   Disposal(ten day) gain=£2,500.00 (proceeds=£20,000.00 - cost=£17,500.00 - fees=£0.00)
 ...
 process section 104
+section104: //BUY* Deposit 217,500 GBP 'CRYPTO41350-2' 2020-01-01T00:00:00 GMT [TID:1.1] <- transfer
+section104: //SELL Trade 200,000 GBP (=£200,000.00 GBP) 'CRYPTO41350-2' 2020-01-01T00:00:00 GMT 'M Ltd holds 14,000 token B in a pool. It spent a total of £200,000 acquiring them, which is the pooled allowable cost.' [TID:2.2] <- fiat
+section104: //SELL Trade 17,500 GBP (=£17,500.00 GBP) 'CRYPTO41350-2' 2020-08-30T01:00:00 BST 'On 30 August 2018 M Ltd buys 500 token B for £17,500.' [TID:3.2] <- fiat
+section104: //BUY Trade 160,000 GBP (=£160,000.00 GBP) 'CRYPTO41350-2' 2020-09-04T01:00:00 BST 'Then on 4 September 2018 M Ltd sells 4,000 tokens B for £160,000.' [TID:4.1] <- fiat
 section104: BUY Trade 14,000 TOKENA (=£200,000.00 GBP) 'CRYPTO41350-2' 2020-01-01T00:00:00 GMT 'M Ltd holds 14,000 token B in a pool. It spent a total of £200,000 acquiring them, which is the pooled allowable cost.' [TID:2.1]
 section104:   TOKENA=14,000 (+14,000) cost=£200,000.00 GBP (+£200,000.00 GBP) fees=£0.00 GBP (+£0.00 GBP)
 section104: //BUY Trade 500 TOKENA (=£17,500.00 GBP) 'CRYPTO41350-2' 2020-08-30T01:00:00 BST 'On 30 August 2018 M Ltd buys 500 token B for £17,500.' [TID:3.1] <- matched
-section104: //SELL Trade 500 TOKENA (=£20,000.00 GBP) 'CRYPTO41350-2' 2020-09-04T01:00:00 BST 'Then on 4 September 2018 M Ltd sells 4,000 tokens B for £160,000.' [TID:4.2] <- matched
-section104: SELL Trade 3,500 TOKENA (=£140,000.00 GBP) 'CRYPTO41350-2' 2020-09-04T01:00:00 BST 'Then on 4 September 2018 M Ltd sells 4,000 tokens B for £160,000.' [TID:4.3]
+section104: //SELL Trade 500 TOKENA (=£20,000.00 GBP) 'CRYPTO41350-2' 2020-09-04T01:00:00 BST 'Then on 4 September 2018 M Ltd sells 4,000 tokens B for £160,000.' [TID:4.3] <- matched
+section104: SELL Trade 3,500 TOKENA (=£140,000.00 GBP) 'CRYPTO41350-2' 2020-09-04T01:00:00 BST 'Then on 4 September 2018 M Ltd sells 4,000 tokens B for £160,000.' [TID:4.4]
 section104:   TOKENA=10,500 (-3,500) cost=£150,000.00 GBP (-£50,000.00 GBP) fees=£0.00 GBP (-£0.00 GBP)
 section104:   Disposal(section 104) gain=£90,000.00 (proceeds=£140,000.00 - cost=£50,000.00 - fees=£0.00)
 ```
