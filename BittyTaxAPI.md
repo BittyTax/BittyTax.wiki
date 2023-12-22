@@ -1,5 +1,4 @@
-## Overview
-
+# Overview
 The BittyTaxAPI is a free service for current and historical foreign exchange rates published by the [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html). The reference rates are updated around 16:00 CET every working day.
 
 BittyTaxAPI was created in response to the discontinuation of a free, and usable service, by both RatesAPI and [ExchangeRatesAPI](https://exchangeratesapi.io).
@@ -17,19 +16,22 @@ You are granted license to use this API server for personal use only. If you wou
 ## Support
 If you have problems, either the API response, or connectivity, please raise an [issue](https://github.com/BittyTax/BittyTax/issues) on GitHub or contact via [Discord].
 
-## API Endpoints
+## Donations
+If you would like to support the BittyTax project and the hosting of this API server, please consider [sponsoring](https://github.com/sponsors/BittyTax) us. You can also donate via [PayPal] or in [bitcoin]. All donations are gratefully received.
 
-### Supported Symbols
+Disclosure: All donations go to Nano Nano Ltd, the creator and maintainer of this project. Nano Nano Ltd is not a charity, or non-profit organisation.
 
+# API Endpoints
+
+## Supported Symbols
 Get a list of all the supported currencies.
 
-#### API Request:
-
+### API Request:
 ```console
 https://api.bitty.tax/v1/symbols
 ```
 
-#### API Response:
+### API Response:
 ```
 {
    "success":true,
@@ -48,11 +50,10 @@ https://api.bitty.tax/v1/symbols
 | success | True to false depending if API is successful or not. |
 | symbols | All supported currencies with their respective three-letter currency codes and names. |
 
-### Latest Rates 
+## Latest Rates 
 Get the latest foreign exchange rates.
 
-#### API Request:
-
+### API Request:
 ```console
 https://api.bitty.tax/v1/latest
     ? base = USD
@@ -64,7 +65,7 @@ https://api.bitty.tax/v1/latest
 | base | Currency code of your preferred base currency (default EUR). |
 | symbols | List of comma-separated currency codes to limit output (default ALL symbols). |
 
-#### API Response:
+### API Response:
 
 ```
 {
@@ -86,12 +87,10 @@ https://api.bitty.tax/v1/latest
 | date | The date for which the latest rates are for. |
 | rates | Exchange rate data for the currencies you have requested. |
 
-### Historical Rates (Day)
-
+## Historical Rates (Day)
 Get historical rates for any day since 1999, date format must be YYYY-MM-DD.
 
-#### API Request:
-
+### API Request:
 ```console
 https://api.bitty.tax/v1/2021-07-31
     ? base = USD
@@ -103,8 +102,7 @@ https://api.bitty.tax/v1/2021-07-31
 | base | Currency code of your preferred base currency (default EUR). |
 | symbols | List of comma-separated currency codes to limit output (default ALL symbols). |
 
-#### API Response:
-
+### API Response:
 ```
 {
    "success":true,
@@ -125,12 +123,10 @@ https://api.bitty.tax/v1/2021-07-31
 | date | The date for which the historical rates are for. |
 | rates | Exchange rate data for the currencies you have requested. |
 
-### Historical Rates (Time Period)
-
+## Historical Rates (Time Period)
 Get historical daily rates for a time period of your choice, with a maximum of 31 days.
 
-#### API Request:
-
+### API Request:
 ```console
 https://api.bitty.tax/v1/history
     ? start_at = 2022-01-03
@@ -146,8 +142,7 @@ https://api.bitty.tax/v1/history
 | base | Currency code of your preferred base currency (default EUR). |
 | symbols | List of comma-separated currency codes to limit output (default ALL symbols). |
 
-#### API Response:
-
+### API Response:
 ```
 {
    "success":true,
@@ -177,11 +172,6 @@ https://api.bitty.tax/v1/history
 | success | True to false depending if API is successful or not. |
 | base | Currency code of your preferred base currency (default EUR). |
 | rates | Exchange rate data for the dates and currencies you have requested. |
-
-## Donations
-If you would like to support the BittyTax project and the hosting of this API server, please consider [sponsoring](https://github.com/sponsors/BittyTax) us. You can also donate via [PayPal] or in [bitcoin]. All donations are gratefully received.
-
-Disclosure: All donations go to Nano Nano Ltd, the creator and maintainer of this project. Nano Nano Ltd is not a charity, or non-profit organisation.
 
 [Discord]: https://discord.gg/NHE3QFt
 [PayPal]: https://www.paypal.com/donate?hosted_button_id=HVBQW8TBEHXLC
