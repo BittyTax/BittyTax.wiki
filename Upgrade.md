@@ -1,31 +1,31 @@
 ## Upgrading
-
-To upgrade to the latest stable release:
+To upgrade to the latest official release:
 
 ```console
-    $ pip install --upgrade BittyTax
+pip install --upgrade BittyTax
+```
+
+Check you have the correct new version (v0.5.2) installed:
+
+```console
+bittytax --version
 ```
 
 Alternatively you can upgrade to the latest ["unreleased" version from GitHub](https://github.com/BittyTax/BittyTax/wiki/Installation#installing-unreleased-version-from-github).
+## Upgrading from version 0.5.1
+The tax calculations for NFTs have been corrected, they are no longer "same day" pooled, or "same day"/"bed & breakfast" matched. NFT disposals will appear as "Unpooled" in the report. If you have made any NFT disposals, we recommend you re-generate your tax reports to ensure your capital gains tax is correct.
 
-Check you have the correct new version installed:
+All changes are detailed in the [CHANGELOG](https://github.com/BittyTax/BittyTax/blob/master/CHANGELOG.md#version-052-2023-12-22).
 
-```console
-    $ bittytax --version
-    bittytax v0.5.1
-```
 ## Upgrading from version 0.5.0
-
 The `Lost` transaction type was incorrectly performing the buy-back before the sell, resulting in a loss for only half of the purchase cost. If you have used this transaction type previously we recommend you re-generate your tax reports to ensure the capital gains disposal is for the full cost of the lost asset.
 
 All changes are detailed in the [CHANGELOG](https://github.com/BittyTax/BittyTax/blob/master/CHANGELOG.md#version-051-2023-04-04).
 
 ## Upgrading from version 0.4.x
-
 Below is a list of the important changes to be aware when upgrading to v0.5.x. All changes are detailed in the [CHANGELOG](https://github.com/BittyTax/BittyTax/blob/master/CHANGELOG.md#version-050-beta-2021-11-11).
 
 ### Transaction Notes
-
 A new Note field (column M) has been added to the transaction record format, see [Transaction Records](https://github.com/BittyTax/BittyTax#transaction-records).
 
 Although optional, it is recommended that you add the new Note column to all your existing transaction records, otherwise the Note field will be populated by the first column of the raw data to the right of your transaction record.
@@ -37,14 +37,12 @@ The Note is used as a description field in the income tax report, to make tracki
 Transaction notes also appear in the debug logging to help you find any issues.
 
 ### Charity-Sent
-
 The `Charity-Sent` transaction type has been changed from a normal disposal (same as a `Gift-Sent`) to be a "No Gain/No Loss" disposal, see [Charity-Sent](https://github.com/BittyTax/BittyTax#charity-sent) in the README.
 
 If you have used this transaction type previously, we recommend you re-generate your tax reports as you may have overpaid capital gains tax.
 
 ### New Config
-
-Changes have been made to the [default](https://github.com/BittyTax/BittyTax/blob/master/src/bittytax/config/bittytax.conf) config file.
+Changes have been made to the [default](https://github.com/BittyTax/BittyTax/blob/f43d492b8e2a0a09be90b1128c8fdaf367f54300/bittytax/config/bittytax.conf) config file.
 
 This new config is only installed for new installations of Bittytax, if you upgraded, you will have to make these changes manually.
 
@@ -53,7 +51,6 @@ Your `bittytax.conf` config file resides in the .bittytax folder within your hom
 You can check any config changes by turning on debug, `bittytax -d`.
 
 #### data_source_fiat
-
 The ExchangeRatesAPI and RatesAPI, used for retrieving foreign currency exchange rates are no longer supported.
 
 The RatesAPI is defunct, and [ExchangeRatesAPI](https://exchangeratesapi.io) now requires an API key, for which the free version has a low transaction cap.
@@ -69,7 +66,6 @@ data_source_fiat:
 ```
 
 #### transfers_include
-
 The default for transfers_include has changed from `True` to `False`.
 
 This means the transfer transactions types (Deposit and Withdrawal) are excluded from the tax calculations.
