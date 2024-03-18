@@ -139,7 +139,7 @@ The table below summarises how each transaction type will be taxed according to 
 | `Gift-Sent` | :eight_spoked_asterisk: | | 
 | `Gift-Spouse` | :eight_spoked_asterisk: | | 
 | `Charity-Sent` | :eight_spoked_asterisk: | | 
-| `Lost` | :white_check_mark: | | 
+| `Lost` | | |
 
 :eight_spoked_asterisk: These are not liable for capital gains tax (within limitations), they will appear in the "Other Disposals" section of your tax report.
 
