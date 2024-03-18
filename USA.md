@@ -84,6 +84,17 @@ It is used by the following parsers:
 * Trezor Suite
 * Volt
 
+#### trade_allowable_cost_type
+For US this should be set to 0, so the fee is attributed to only the buy asset for crypto-to-crypto trades. See [here](https://github.com/BittyTax/BittyTax?tab=readme-ov-file#trade_allowable_cost_type).
+
+* 0 = Buy asset
+* 1 = Sell asset
+* 2 = Split evenly between the buy and sell asset
+
+```yaml
+trade_allowable_cost_type: 0
+```
+
 #### lost_buyback
 Lost buyback is not required for the US. See [here](https://github.com/BittyTax/BittyTax?tab=readme-ov-file#lost_buyback).
 
@@ -120,8 +131,8 @@ The table below summarises how each transaction type will be taxed according to 
 | `Fork` | | :white_check_mark: |
 | `Airdrop` | | :white_check_mark: |
 | `Referral` | | :white_check_mark: |
-| `Cashback` | | |
-| `Fee-Rebate` | | |
+| `Cashback` | | :white_check_mark: |
+| `Fee-Rebate` | | :white_check_mark: |
 | `Trade` | :white_check_mark: | |
 | `Withdrawal` | | |
 | `Spend` | :white_check_mark: | |
