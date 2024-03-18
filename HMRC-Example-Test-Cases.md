@@ -35,7 +35,7 @@ Cryptoassets for individuals, Capital Gains Tax pooling examples.
 
 * Test spec: [CRYPTO22251](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto22251)
 * Test transaction records: [CRYPTO22251.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO22251.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 ```console
 process section 104
 section104: //BUY* Deposit 126,000 GBP 'CRYPTO22251' 2020-01-01T00:00:00 GMT [TID:1.1] <- transfer
@@ -58,7 +58,7 @@ HMRC is rounding up the pence into pounds when calculating the allowable costs, 
 
 * Test spec: [CRYPTO22252](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto22252)
 * Test transaction records: [CRYPTO22252.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO22252.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 ```console
 pool same day transactions
 pool: SELL Trade 1,500 TOKENB (=£1,400.00 GBP) 'CRYPTO22252' 2020-06-23T20:00:00 BST '<pooled>' [TID:3.2] (2)
@@ -93,7 +93,7 @@ BittyTax matches a disposal to only one acquisition at a time, this can result i
 
 * Test spec: [CRYPTO22253](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto22253)
 * Test transaction records: [CRYPTO22253.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO22253.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 ```console
 match bed & breakfast transactions
 match: SELL Trade 1,000 TOKENC (=£400.00 GBP) 'CRYPTO22253' 2020-03-31T01:00:00 BST 'On 31 March 20XX Rachel disposes of 1,000 token C for £400.' [TID:3.2]
@@ -148,7 +148,7 @@ BittyTax matches the same day acquisition and disposal first creating a "same da
 
 * Test spec: [CRYPTO22254](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto22254)
 * Test transaction records: [CRYPTO22254.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO22254.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 ```console
 pool same day transactions
 pool: BUY Trade 6,500 TOKEND (=£500.00 GBP) 'CRYPTO22254' 2020-01-31T10:00:00 GMT '<pooled>' [TID:4.1] (4)
@@ -192,7 +192,7 @@ BittyTax matches the "30 day rule" disposal to the acquisition first, creating a
 
 * Test spec: [CRYPTO22255](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto22255)
 * Test transaction records: [CRYPTO22255.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO22255.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 ```console
 match bed & breakfast transactions
 match: SELL Trade 4,000 TOKENE (=£160,000.00 GBP) 'CRYPTO22255' 2020-08-30T10:00:00 BST 'On 30 August 20XX Melanie sells 4,000 token E for £160,000.' [TID:3.2]
@@ -224,7 +224,7 @@ BittyTax matches the same day acquisition and disposal first creating a "same da
 
 * Test spec: [CRYPTO22256](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto22256)
 * Test transaction records: [CRYPTO22256.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO22256.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 ```console
 match same day transactions
 match: BUY Trade 10,000 TOKENF (=£45,000.00 GBP) 'CRYPTO22256' 2020-07-31T10:00:00 BST '31 July 20XX – acquisition of 10,000 token F for £45,000.' [TID:3.1]
@@ -279,7 +279,7 @@ BittyTax matches the same day acquisition and disposal first creating a "same da
 
 * Test spec: [CRYPTO22257](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto22257)
 * Test transaction records: [CRYPTO22257.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO22257.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 ```console
 pool same day transactions
 pool: SELL Trade 1,550 TOKENG (=£4,850.00 GBP) 'CRYPTO22257' 2020-08-31T12:00:00 BST '<pooled>' [TID:3.2] (2)
@@ -346,7 +346,7 @@ section104:   Disposal(section 104) gain=£-1,416.67 (proceeds=£2,430.00 - cost
 ## 8. Example - Fees satisfied in tokens
 * Test spec: [CRYPTO22280](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto22280)
 * Test transaction records: [CRYPTO22280.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO22280.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 
 ```console
 pool same day transactions
@@ -377,7 +377,7 @@ bittytax --taxrules UK_COMPANY_JAN -d CRYPTO41350-1.xlsx
 ## 1. Example 1
 * Test spec: [CRYPTO41350-1](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto41350)
 * Test transaction records: [CRYPTO41350-1.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO41350-1.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 
 ```console
 process section 104
@@ -397,7 +397,7 @@ section104:   Disposal(section 104) gain=£258,000.00 (proceeds=£300,000.00 - c
 ## 2. Example 2
 * Test spec: [CRYPTO41350-2](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto41350)
 * Test transaction records: [CRYPTO41350-2.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO41350-2.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 
 ```console
 match ten day transactions
@@ -428,7 +428,7 @@ Decentralised Finance, lending and staking, Chargeable Gains.
 In this example an NFT has been used to record the rights of the loan.
 * Test spec: [CRYPTO61671](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto61671)
 * Test transaction records: [CRYPTO61671.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO61671.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 
 ```console
 process section 104
@@ -447,7 +447,7 @@ section104:   ~loan-Terri-Jay #1=1 (+1) cost=£150.00 GBP (+£150.00 GBP) fees=�
 In this example an NFT has been used to record the rights of the loan.
 * Test spec: [CRYPTO61672](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto61672)
 * Test transaction records: [CRYPTO61672.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO61672.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 
 ```console
 process section 104
@@ -466,7 +466,7 @@ section104:   ~loan-Chris #1=1 (+1) cost=£150.00 GBP (+£150.00 GBP) fees=£0.0
 In this example an NFT has been used to record the rights of the loan.
 * Test spec: [CRYPTO61673](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto61673)
 * Test transaction records: [CRYPTO61673.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO61673.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 
 ```console
 process section 104
@@ -487,7 +487,7 @@ In this LP token acquisition example you will notice the valuations have been sw
 HMRC is rounding up the pence into pounds when calculating the allowable costs, i.e. £11.54 becomes £12. BittyTax does NOT round up pence.
 * Test spec: [CRYPTO61674](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto61674)
 * Test transaction records: [CRYPTO61674.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO61674.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 
 ```console
 pool same day transactions
@@ -516,7 +516,7 @@ section104:   Disposal(section 104) gain=£0.96 (proceeds=£3.46 - cost=£2.50 -
 ## 5. Example 5 - disposal when a borrower’s collateral is liquidated
 * Test spec: [CRYPTO61675](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto61675)
 * Test transaction records: [CRYPTO61675.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO61675.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 
 ```console
 process section 104
@@ -533,7 +533,7 @@ section104:   Disposal(section 104) gain=£11.00 (proceeds=£66.00 - cost=£55.0
 ## 6. Example 6 - borrower satisfies the loan
 * Test spec: [CRYPTO61676](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto61676)
 * Test transaction records: [CRYPTO61676.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO61676.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 
 ```console
 process section 104
@@ -551,7 +551,7 @@ section104:   Disposal(section 104) gain=£1,050.00 (proceeds=£6,300.00 - cost=
 In this example an NFT has been used to record the rights of the loan.
 * Test spec: [CRYPTO61677](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto61677)
 * Test transaction records: [CRYPTO61677.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO61677.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 
 ```console
 pool same day transactions
@@ -580,7 +580,7 @@ section104:   Disposal(unpooled) gain=£10.00 (proceeds=£160.00 - cost=£150.00
 In this example an NFT has been used to record the rights of the loan.
 * Test spec: [CRYPTO61678](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto61678)
 * Test transaction records: [CRYPTO61678.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO61678.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 
 ```console
 pool same day transactions
@@ -610,7 +610,7 @@ In this example an NFT has been used to record the rights of the loan.
 In this example an NFT has been used to record the rights of the loan.
 * Test spec: [CRYPTO61679](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto61679)
 * Test transaction records: [CRYPTO61679.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO61679.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 
 ```console
 process section 104
@@ -637,7 +637,7 @@ In this LP token acquisition and disposal example you will notice the valuations
 
 * Test spec: [CRYPTO61680](https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto61680)
 * Test transaction records: [CRYPTO61680.xlsx](https://github.com/BittyTax/BittyTax/raw/master/test/HMRC-Examples/CRYPTO61680.xlsx)
-* Test results: [:heavy_check_mark:]
+* Test results: [ :heavy_check_mark: ]
 
 ```console
 pool same day transactions
