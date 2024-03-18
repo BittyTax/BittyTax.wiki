@@ -1,0 +1,140 @@
+# USA
+There is a new feature branch which supports IRS tax rules for US users [here](https://github.com/BittyTax/BittyTax/tree/features/usa-tax-rules).
+
+This is a proof of concept, it only has support for US, not UK. The plan is to merge this into the existing UK version, as well as adding support for potentially other countries at a later stage.
+
+## Installation
+Install via the ZIP archive:
+
+```console
+pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/features/usa-tax-rules.zip 
+```
+
+Alternatively, if you have `git` installed, install using:
+
+```console
+pip install git+https://github.com/BittyTax/BittyTax@features/usa-tax_rules
+```
+
+Check the new version has been installed successfully. It should show version v0.5.3.dev3.
+
+```console
+pip show BittyTax
+bittytax --version
+```
+
+If you get problems you can try uninstalling first:
+
+```console
+pip uninstall BittyTax
+```
+
+## Config
+The US version has/requires the config below which is different to the [defaults](https://github.com/BittyTax/BittyTax?tab=readme-ov-file#config) used by the UK version.
+
+#### local_currency
+The local currency should be set to USD.
+
+```yaml
+local_currency: 'USD'
+```
+
+#### local_timezone
+The local timezone is used when calculating the tax year end, as well as the short-term/long-term holding period.  The local timezone defaults to US/Eastern. 
+
+```yaml
+local_timezone: 'America/New_York'
+```
+
+It is also important for the Conversion Tool, the following Wallets/Explorers export data with a local timestamp, this will be converted to UTC time.
+
+* Electrum
+* Qt Wallet 
+* Trezor Suite
+* Volt
+* Zerion
+
+Other US timezones can be configured:
+
+| Region | Timezone Identifier |
+| --- | ---|
+| US/Alaska | 'America/Anchorage' |
+| US/Aleutian | 'America/Adak' |
+| US/Arizona | 'America/Phoenix' |
+| US/Central | 'America/Chicago' |
+| US/East-Indiana | 'America/Indiana/Indianapolis' |
+| US/Eastern | 'America/New_York' (default) |
+| US/Hawaii | 'Pacific/Honolulu' |
+| US/Indiana-Starke | 'America/Indiana/Knox' |
+| US/Michigan | 'America/Detroit' |
+| US/Mountain | 'America/Denver' |
+| US/Pacific | 'America/Los_Angeles' |
+
+#### date_is_day_first
+This parameter is used by the Conversion Tool when parsing dates which are in a localised format. For the US it needs to be set to False.
+
+```yaml
+date_is_day_first: False
+```
+
+It is used by the following parsers:
+
+* Bitfinex
+* CoinTracking
+* Trezor Suite
+* Volt
+
+#### lost_buyback
+Lost buyback is not required for the US. See [here](https://github.com/BittyTax/BittyTax?tab=readme-ov-file#lost_buyback).
+
+```yaml
+lost_buyback: False
+```
+
+#### fiat_income
+Income received in fiat currency should be included along with crypto in the income report. See [here](https://github.com/BittyTax/BittyTax?tab=readme-ov-file#fiat_income).
+
+```yaml
+fiat_income: True
+```
+
+#### default_tax_rules
+This is a new config parameter. It lets you set the default tax rules for the Accounting Tool. This is something more for the future, as this version only supports US Individuals.
+
+```yaml
+default_tax_rules: 'US_INDIVIDUAL'
+```
+
+## Accounting Tool
+The table below summarises how each transaction type will be taxed according to the [IRS tax rules](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions).
+
+| Transaction Type | Capital Gains | Income | 
+| ---- | --- | --- |
+| `Deposit` | | | 
+| `Mining` | | :white_check_mark: |
+| `Staking` | | :white_check_mark: |
+| `Interest` | | :white_check_mark: |
+| `Dividend` | | :white_check_mark: |
+| `Income` | | :white_check_mark: |
+| `Gift-Received` |  | |
+| `Fork` | | :white_check_mark: |
+| `Airdrop` | | :white_check_mark: |
+| `Referral` | | :white_check_mark: |
+| `Cashback` | | |
+| `Fee-Rebate` | | |
+| `Trade` | :white_check_mark: | |
+| `Withdrawal` | | |
+| `Spend` | :white_check_mark: | |
+| `Gift-Sent` | :eight_spoked_asterisk: | | 
+| `Gift-Spouse` | :eight_spoked_asterisk: | | 
+| `Charity-Sent` | :eight_spoked_asterisk: | | 
+| `Lost` | :white_check_mark: | | 
+
+:eight_spoked_asterisk: These are not liable for capital gains tax (within limitations), they will appear in the "Other Disposals" section of your tax report.
+
+Only trading fees are included as an allowed cost.
+
+Capital Gains disposals are categorised as either Short-Term or Long-Term depending on how long you have held the asset. Short-term means you have held the asset for less that 1 year.
+
+### FIFO
+The only method currently implemented for matching disposals to acquisitions is FIFO (First-In, First-Out). If you would like additional methods implemented, please get in touch.
