@@ -2,28 +2,61 @@ Although BittyTax is primarily targeted for UK tax rules and prices calculated i
 
 The number of international users of BittyTax is growing, this page is used to describe those features.
 
+## USA
+If you would like to beta test the US version of BittyTax which supports IRS tax rules, see [here](https://github.com/BittyTax/BittyTax/wiki/USA).
+
 ## Config
 
+### local_currency
 To use the tools for a different local currency, you should change or add the following [config](https://github.com/BittyTax/BittyTax#config) in your bittytax.conf file.
 
 ```yaml
 local_currency: 'EUR'
 ```
 
-The default local currency is GBP if not specified.
+The default local currency is 'GBP' if not specified. See [BittyTaxAPI](https://github.com/BittyTax/BittyTax/wiki/BittyTaxAPI) for supported local currencies.
 
-See [BittyTaxAPI](https://github.com/BittyTax/BittyTax/wiki/BittyTaxAPI) for supported local currencies.
+### local_timezone
+To use the Conversion Tool for a different timezone, you should change the following parameter.
+
+```yaml
+local_timezone: 'Europe/Brussels'
+```
+
+The default local timezone is 'Europe/London' if not specified.
+
+The following Wallets/Explorers export data with a local timestamp, this will be converted to UTC time.
+
+* Electrum
+* Qt Wallet
+* Trezor Suite
+* Volt
+* Zerion
+
+#### date_is_day_first
+This parameter is used by the Conversion Tool when parsing dates which are in a localised format.
+
+```yaml
+date_is_day_first: False
+```
+
+The default is `True` if not specified.
+
+It is used by the following parsers:
+
+* Bitfinex
+* CoinTracking
+* Trezor Suite
+* Volt
 
 ## Conversion Tool
-
 The conversion tool `bittytax_conv` has full international support.
 
 * Any fiat values derived from the exported data files are converted into the local currency
 * The value headers in the output file indicate what currency has been used (i.e. "Buy Value in USD")
+* Timestamps in local time are converted into UTC
 
-Note, for some desktop wallets (Electrum, QT Wallet, etc) we assume local time is 'Europe/London', this would better defined as [config](https://github.com/BittyTax/BittyTax#config). Someone please raise issue for this :) 
 ## Price Tool
-
 The price tool `bittytax_price` has full international support.
 
 ```console
@@ -34,7 +67,6 @@ $ bittytax_price latest ETH
 ```
 
 ## Accounting Tool
-
 The accounting tool currently only supports tax rules for UK individuals and UK companies, but the initial 3 steps of processing are generic so support any local currency.
 
 1. [Import Transaction Records](https://github.com/BittyTax/BittyTax#import-transaction-records)
@@ -45,14 +77,5 @@ The accounting tool currently only supports tax rules for UK individuals and UK 
 
 You can use the `--export` option to retrieve your transaction records with the price data populated, if you wanted to do your taxes manually.
 
-### FIFO
-
+### Other Countries
 If you are interested in adding support for a countries tax rules, please fork the code and change any UK specific rules with your own countries requirements. Don't worry about making it compatible with the existing UK tax rules, I can do this once the common touch points have been discovered.
-
-Lots of countries use the FIFO method (First In, First Out) to match buys with sells, you can use the `tax.match_sell(None)` method with no rule specified to achieve this.
-
-## Related Issues
-
-* [#40 USA?](https://github.com/BittyTax/BittyTax/issues/40)
-* [#128 Add "Value Fiat" column to Transaction Records to indication which fiat Value fields are in](https://github.com/BittyTax/BittyTax/issues/128)
-~                                                                                                                                                       
