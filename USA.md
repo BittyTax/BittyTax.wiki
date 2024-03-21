@@ -147,5 +147,26 @@ Only trading fees are included as an allowed cost.
 
 Capital Gains disposals are categorised as either Short-Term or Long-Term depending on how long you have held the asset. Short-term means you have held the asset for less that 1 year.
 
+You can see an example of the BittyTax US PDF report [here](https://github.com/BittyTax/BittyTax/blob/features/usa-tax-rules/data/BittyTax_Report_US.pdf).
+
 ### FIFO
 The only method currently implemented for matching disposals to acquisitions is FIFO (First-In, First-Out). If you would like additional methods implemented, please get in touch.
+
+### Output Format
+
+A new command argument has been added `--format`, this lets you choose the output format of your tax report.
+
+The following options are available:
+
+| Format | Description | Default Filename |
+| --- | --- | --- |
+| `PDF` | BittyTax tax report in PDF format (default) | BittyTax_Report.pdf |
+| `F8949` | TBD | |
+| `TURBOTAX` | TurboTax "Other (Gain/Loss)" CSV format | TurboTax.csv |
+| `TAXACT` | TaxAct "1099-B CSV import" format | TaxAct.csv |
+
+
+For example:
+```console
+bittytax BittyTax_Records.xlsx --format TURBOTAX
+```
