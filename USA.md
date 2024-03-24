@@ -161,12 +161,13 @@ The following options are available:
 | Format | Description | Default Filename |
 | --- | --- | --- |
 | `PDF` | BittyTax tax report in PDF format (default) | BittyTax_Report.pdf |
-| `F8949` | TBD | |
-| `TURBOTAX` | TurboTax "Other (Gain/Loss)" CSV format | TurboTax.csv |
-| `TAXACT` | TaxAct "1099-B CSV import" format | TaxAct.csv |
+| `F8949` | IRS Form 8949 | BittyTax_f8949-\<year\>.pdf |
+| `TURBOTAX_CSV` | TurboTax Online "Other (Gain/Loss)" CSV format | BittyTax_TurboTax.csv |
+| `TURBOTAX_TXF` | TurboTax Desktop TXF format | BittyTax_TurboTax.txf |
+| `TAXACT` | TaxAct "1099-B CSV import" format | BittyTax_TaxAct.csv |
 
 
 For example:
 ```console
-bittytax BittyTax_Records.xlsx --format TURBOTAX
+bittytax BittyTax_Records.xlsx --format TURBOTAX_CSV
 ```
