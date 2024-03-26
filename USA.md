@@ -161,13 +161,16 @@ The following options are available:
 | Format | Description | Default Filename |
 | --- | --- | --- |
 | `PDF` | BittyTax tax report in PDF format (default) | BittyTax_Report.pdf |
-| `F8949` | IRS Form 8949 | BittyTax_f8949-\<year\>.pdf |
+| `IRS` | IRS Form 8949 | BittyTax_IRS-\<year\>.pdf |
 | `TURBOTAX_CSV` | TurboTax Online "Other (Gain/Loss)" CSV format | BittyTax_TurboTax.csv |
 | `TURBOTAX_TXF` | TurboTax Desktop TXF format | BittyTax_TurboTax.txf |
 | `TAXACT` | TaxAct "1099-B CSV import" format | BittyTax_TaxAct.csv |
-
 
 For example:
 ```console
 bittytax BittyTax_Records.xlsx --format TURBOTAX_CSV
 ```
+
+TurboTax may or may not recognise an acquisition date of "VARIOUS", i.e. when there are multiple purchase dates.
+
+To help you categorise this disposal correctly, BittyTax will use "VARIOUS" in uppercase for a long-term disposal, and lowercase "various" for short-term.
