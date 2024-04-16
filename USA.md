@@ -13,7 +13,7 @@ pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/features/usa
 Alternatively, if you have `git` installed, install using:
 
 ```console
-pip install git+https://github.com/BittyTax/BittyTax@features/usa-tax_rules
+pip install git+https://github.com/BittyTax/BittyTax@features/usa-tax-rules
 ```
 
 Check the new version has been installed successfully. It should show version v0.5.3.dev3.
