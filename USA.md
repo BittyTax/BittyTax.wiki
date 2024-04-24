@@ -116,6 +116,15 @@ This is a new config parameter. It lets you set the default tax rules for the Ac
 default_tax_rules: 'US_INDIVIDUAL'
 ```
 
+#### cost_basis_zero_if_missing
+This is a new config parameter. When set to `True` BittyTax will automatically add an acquisition (Buy) with a cost basis of zero, for any disposal (Sell) amount where a matching Buy is missing from your transaction records.
+
+When this happens the integrity check will fail since more tokens have been created than originally accounted for. The difference should be the total amount of the tokens created at zero cost.
+
+A new option has been added to let you continue if the intergiry check fails without having to re-run the Accounting tool.
+
+The default for this parameter is `False`.
+
 ## Accounting Tool
 The table below summarises how each transaction type will be taxed according to the [IRS tax rules](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions).
 
@@ -151,6 +160,8 @@ You can see an example of the BittyTax US PDF report [here](https://github.com/B
 
 ### FIFO
 The only method currently implemented for matching disposals to acquisitions is FIFO (First-In, First-Out). If you would like additional methods implemented, please get in touch.
+
+If no matching acquisition can be found for a disposal, a warning will be produced and the Accounting Tool will exit with an error. That is unless the config parameter [cost_basis_zero_if_missing](https://github.com/BittyTax/BittyTax/wiki/USA/_edit#cost_basis_zero_if_missing) has been used.
 
 ### Output Format
 
