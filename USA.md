@@ -71,7 +71,7 @@ Other US timezones can be configured:
 | US/Pacific | 'America/Los_Angeles' |
 
 #### date_is_day_first
-This parameter is used by the Conversion Tool when parsing dates which are in a localised format. For the US it needs to be set to False.
+This parameter is used by the Conversion Tool when parsing dates which are in a localised format. For the US it needs to be set to `False`.
 
 ```yaml
 date_is_day_first: False
@@ -121,9 +121,18 @@ This is a new config parameter. When set to `True` BittyTax will automatically a
 
 When this happens the integrity check will fail since more tokens have been created than originally accounted for. The difference should be the total amount of the tokens created at zero cost.
 
-A new option has been added to let you continue if the intergiry check fails without having to re-run the Accounting tool.
+A new option has been added to let you continue if the integrity check fails without having to re-run the Accounting tool.
 
 The default for this parameter is `False`.
+
+#### transaction_fee_allowable_cost
+This is a new config parameter. It controls if transaction fees (the fee paid to miners for storing transactions on the blockchain) are an allowable cost or not.
+
+For the US this is set to `False`, only trading fees are included as an allowed cost.
+
+```yaml
+transaction_fee_allowable_cost: False
+```
 
 ## Accounting Tool
 The table below summarises how each transaction type will be taxed according to the [IRS tax rules](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions).
@@ -131,8 +140,9 @@ The table below summarises how each transaction type will be taxed according to 
 | Transaction Type | Capital Gains | Income | 
 | ---- | --- | --- |
 | `Deposit` | | | 
+| `Unstake` | | |
 | `Mining` | | :white_check_mark: |
-| `Staking` | | :white_check_mark: |
+| `Staking-Reward` / `Staking` | | :white_check_mark: |
 | `Interest` | | :white_check_mark: |
 | `Dividend` | | :white_check_mark: |
 | `Income` | | :white_check_mark: |
@@ -143,28 +153,27 @@ The table below summarises how each transaction type will be taxed according to 
 | `Cashback` | | :white_check_mark: |
 | `Fee-Rebate` | | :white_check_mark: |
 | `Trade` | :white_check_mark: | |
+| `Swap` | :eight_spoked_asterisk: | |
 | `Withdrawal` | | |
+| `Stake` | | |
 | `Spend` | :white_check_mark: | |
 | `Gift-Sent` | :eight_spoked_asterisk: | | 
 | `Gift-Spouse` | :eight_spoked_asterisk: | | 
 | `Charity-Sent` | :eight_spoked_asterisk: | | 
 | `Lost` | | |
 
-:eight_spoked_asterisk: These are not liable for capital gains tax (within limitations), they will appear in the "Other Disposals" section of your tax report.
-
-Only trading fees are included as an allowed cost.
+:eight_spoked_asterisk: These are not liable for capital gains tax (within limitations), they will appear in the "Non-Taxable Transactions" section of your tax report.
 
 Capital Gains disposals are categorised as either Short-Term or Long-Term depending on how long you have held the asset. Short-term means you have held the asset for less that 1 year.
 
 You can see an example of the BittyTax US PDF report [here](https://github.com/BittyTax/BittyTax/blob/features/usa-tax-rules/data/BittyTax_Report_US.pdf).
 
 ### FIFO
-The only method currently implemented for matching disposals to acquisitions is FIFO (First-In, First-Out). If you would like additional methods implemented, please get in touch.
+The only method currently implemented for matching disposals to acquisitions is FIFO (First-In, First-Out). This uses a universal/multi-wallet approach. If you would like additional methods implemented, please get in touch.
 
 If no matching acquisition can be found for a disposal, a warning will be produced and the Accounting Tool will exit with an error. That is unless the config parameter [cost_basis_zero_if_missing](https://github.com/BittyTax/BittyTax/wiki/USA/_edit#cost_basis_zero_if_missing) has been used.
 
 ### Output Format
-
 A new command argument has been added `--format`, this lets you choose the output format of your tax report.
 
 The following options are available:
@@ -172,7 +181,7 @@ The following options are available:
 | Format | Description | Default Filename |
 | --- | --- | --- |
 | `PDF` | BittyTax tax report in PDF format (default) | BittyTax_Report.pdf |
-| `IRS` | IRS Form 8949 | BittyTax_IRS-\<year\>.pdf |
+| `IRS` | IRS Form 8949 PDF(s) | BittyTax_IRS-\<year\>.pdf |
 | `TURBOTAX_CSV` | TurboTax Online "Other (Gain/Loss)" CSV format | BittyTax_TurboTax.csv |
 | `TURBOTAX_TXF` | TurboTax Desktop TXF format | BittyTax_TurboTax.txf |
 | `TAXACT` | TaxAct "1099-B CSV import" format | BittyTax_TaxAct.csv |
@@ -182,6 +191,10 @@ For example:
 bittytax BittyTax_Records.xlsx --format TURBOTAX_CSV
 ```
 
+#### IRS
+If you have more than 14 short or long-term disposals, multiple pages will be added to Form 8949 to accommodate them. Totals will only appear on the final page, not per page.
+
+#### TurboTax
 TurboTax may or may not recognise an acquisition date of "VARIOUS", i.e. when there are multiple purchase dates.
 
-To help you categorise this disposal correctly, BittyTax will use "VARIOUS" in uppercase for a long-term disposal, and lowercase "various" for short-term.
+To help you categorise the disposal correctly, BittyTax will use "VARIOUS" in uppercase for a long-term disposal, and lowercase "various" for short-term.
