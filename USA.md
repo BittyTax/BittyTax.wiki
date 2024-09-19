@@ -181,6 +181,7 @@ The following options are available:
 | Format | Description | Default Filename |
 | --- | --- | --- |
 | `PDF` | BittyTax tax report in PDF format (default) | BittyTax_Report.pdf |
+| `EXCEL` | BittyTax tax report in Excel format | BittyTax_Report.xlsx |
 | `IRS` | IRS Form 8949 PDF(s) | BittyTax_IRS-\<year\>.pdf |
 | `TURBOTAX_CSV` | TurboTax Online "Other (Gain/Loss)" CSV format | BittyTax_TurboTax.csv |
 | `TURBOTAX_TXF` | TurboTax Desktop TXF format | BittyTax_TurboTax.txf |
