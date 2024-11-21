@@ -110,10 +110,10 @@ fiat_income: True
 ```
 
 #### default_tax_rules
-This is a new config parameter. It lets you set the default tax rules for the Accounting Tool. This is something more for the future, as this version only supports US Individuals.
+This is a new config parameter. It lets you set the default tax rules for the Accounting Tool. See [Tax Rules](#tax-rules) for options. 
 
 ```yaml
-default_tax_rules: 'US_INDIVIDUAL'
+default_tax_rules: 'US_INDIVIDUAL_FIFO'
 ```
 
 #### cost_basis_zero_if_missing
@@ -168,10 +168,29 @@ Capital Gains disposals are categorised as either Short-Term or Long-Term depend
 
 You can see an example of the BittyTax US PDF report [here](https://github.com/BittyTax/BittyTax/blob/features/usa-tax-rules/data/BittyTax_Report_US.pdf).
 
-### FIFO
-The only method currently implemented for matching disposals to acquisitions is FIFO (First-In, First-Out). This uses a universal/multi-wallet approach. If you would like additional methods implemented, please get in touch.
+### Cost Basis Method
+The following cost basis methods are supported:
 
-If no matching acquisition can be found for a disposal, a warning will be produced and the Accounting Tool will exit with an error. That is unless the config parameter [cost_basis_zero_if_missing](https://github.com/BittyTax/BittyTax/wiki/USA/_edit#cost_basis_zero_if_missing) has been used.
+1. FIFO (First-In, First-Out)
+2. LIFO (Last-In, First-Out)
+3. HIFO (Highest-In, First-Out)
+4. LOFO (Lowest-In, First-Out) 
+
+All these methods use a universal/multi-wallet approach.
+
+If no matching acquisition can be found for a disposal, a warning will be produced and the Accounting Tool will exit with an error. That is unless the config parameter [cost_basis_zero_if_missing](#cost_basis_zero_if_missing) has been used.
+
+### Tax Rules
+The --taxrules command argument controls which cost basis method will be used. 
+
+The following are supported for US.
+
+1. US_INDIVIDUAL_FIFO 
+2. US_INDIVIDUAL_LIFO
+3. US_INDIVIDUAL_HIFO
+4. US_INDIVIDUAL_LOFO
+
+The default used, if this argument is not specified, is controlled by the config parameter [default_tax_rules](#default_tax_rules).
 
 ### Output Format
 A new command argument has been added `--format`, this lets you choose the output format of your tax report.
