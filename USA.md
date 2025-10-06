@@ -1,7 +1,7 @@
 # USA
-There is a new feature branch which supports IRS tax rules for US users [here](https://github.com/BittyTax/BittyTax/tree/features/usa-tax-rules).
+This feature branch supports IRS tax rules for US users [here](https://github.com/BittyTax/BittyTax/tree/features/usa-tax-rules).
 
-This is a proof of concept, it only has support for US, not UK. The plan is to merge this into the existing UK version, as well as adding support for potentially other countries at a later stage.
+It only has support for US, not UK. The plan is to merge this into the existing UK version, as well as adding support for potentially other countries at a later stage.
 
 ## Installation
 Install via the ZIP archive:
@@ -16,7 +16,7 @@ Alternatively, if you have `git` installed, install using:
 pip install git+https://github.com/BittyTax/BittyTax@features/usa-tax-rules
 ```
 
-Check the new version has been installed successfully. It should show version v0.5.3.dev3.
+Check the usa version has been installed successfully. It should show version v0.5.3.dev3.
 
 ```console
 pip show BittyTax
@@ -84,6 +84,31 @@ It is used by the following parsers:
 * Trezor Suite
 * Volt
 
+#### cost_tracking_method
+This parameter controls the cost tracking method to be used.
+
+* 0 = Universal - legacy method (default)
+* 1 = Per-Wallet
+* 2 = Per-Wallet (from 1 Jan 2025)
+
+Universal is the default (if not configured). This legacy method keeps your asset costs in a single pool, ignoring which wallet it came from.
+
+Per-Wallet tracks your costs per individual wallet. This requires all wallet transfers, a `Withdrawal` followed by a `Deposit`, to be defined correctly. BittyTax assumes transfers are happening in time sequence. If transfers are not correct it could result in a cost basis zero being used, see [cost_basis_zero_if_missing](#cost_basis_zero_if_missing).
+
+Option 2. Is a combination of both methods for IRS compliance. For pre-2025, Universal tracking is used, and then from 1st Jan 2025 it's Per-Wallet.
+
+#### universal_ordering
+This parameter controls how transactions are ordered for the Universal cost tracking method.
+
+* 0 = TID (default)
+* 1 = Date - legacy ordering
+
+Each transaction is allocated a unique Transaction ID (TID) to keep them time-ordered. If transactions have the exact same timestamp, then file ordering is maintained.
+
+For Per-Wallet cost tracking, TID ordering is mandatory. This ensures that transfers between wallets happen in the correct sequence.
+
+Date ordering is the legacy method. When transactions are ordered by date, the strict sequencing of transactions is not maintained. When an asset is bought/sold on the same day, the purchase could be happening after the disposal.
+
 #### trade_allowable_cost_type
 For US this should be set to 0, so the fee is attributed to only the buy asset for crypto-to-crypto trades. See [here](https://github.com/BittyTax/BittyTax?tab=readme-ov-file#trade_allowable_cost_type).
 
@@ -110,23 +135,21 @@ fiat_income: True
 ```
 
 #### default_tax_rules
-This is a new config parameter. It lets you set the default tax rules for the Accounting Tool. See [Tax Rules](#tax-rules) for options. 
+This parameter lets you set the default tax rules for the Accounting Tool. See [Tax Rules](#tax-rules) for options.
 
 ```yaml
 default_tax_rules: 'US_INDIVIDUAL_FIFO'
 ```
 
 #### cost_basis_zero_if_missing
-This is a new config parameter. When set to `True` BittyTax will automatically add an acquisition (Buy) with a cost basis of zero, for any disposal (Sell) amount where a matching Buy is missing from your transaction records.
+When set to `True` BittyTax will automatically add an acquisition (Buy) with a cost basis of zero, for any disposal (Sell) amount where a matching Buy is missing from your transaction records. This applies to both Universal and Per-Wallet cost tracking methods.
 
 When this happens the integrity check will fail since more tokens have been created than originally accounted for. The difference should be the total amount of the tokens created at zero cost.
-
-A new option has been added to let you continue if the integrity check fails without having to re-run the Accounting tool.
 
 The default for this parameter is `False`.
 
 #### transaction_fee_allowable_cost
-This is a new config parameter. It controls if transaction fees (the fee paid to miners for storing transactions on the blockchain) are an allowable cost or not.
+This parameter controls if transaction fees (the fee paid to miners for storing transactions on the blockchain) are an allowable cost or not.
 
 For the US this is set to `False`, only trading fees are included as an allowed cost.
 
@@ -176,7 +199,7 @@ The following cost basis methods are supported:
 3. HIFO (Highest-In, First-Out)
 4. LOFO (Lowest-In, First-Out) 
 
-All these methods use a universal/multi-wallet approach.
+All these methods are applied universally. It is not possible to change the cost basis method for an individual wallet.
 
 If no matching acquisition can be found for a disposal, a warning will be produced and the Accounting Tool will exit with an error. That is unless the config parameter [cost_basis_zero_if_missing](#cost_basis_zero_if_missing) has been used.
 
@@ -193,7 +216,7 @@ The following are supported for US.
 The default used, if this argument is not specified, is controlled by the config parameter [default_tax_rules](#default_tax_rules).
 
 ### Output Format
-A new command argument has been added `--format`, this lets you choose the output format of your tax report.
+The command argument `--format` lets you choose the output format of your tax report.
 
 The following options are available:
 
