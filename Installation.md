@@ -46,7 +46,16 @@ On some Linux distributions, the `pip` command is meant for Python 2 and `pip3` 
 # Step 2: Installing BittyTax
 
 ## Installing pip release
-This will install the latest official release which has been fully tested and is recommended for new users.
+This will install the latest official release from [PyPI](https://pypi.org/project/BittyTax/) which has been fully tested, and is recommended for new users.
+
+First install the spoof packages that make installation simple. No package compilation or additional software required.
+
+```console
+pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/master.zip#subdirectory=src/svglib
+pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/master.zip#subdirectory=src/python-bidi
+```
+
+Install the official BittyTax release.
 
 ```console
 pip install BittyTax
@@ -57,14 +66,18 @@ Once installed correctly all the BittyTax tools (`bittytax`, `bittytax_conv`, `b
 ## Installing "unreleased" version from GitHub
 Installing the "unreleased" version from GitHub, you will be getting all the latest fixes and changes, but may not have been as throughly tested as an official release.
 
-Install via the ZIP archive:
+First install the spoof packages that make installation simple.
 
+```console
+pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/master.zip#subdirectory=src/svglib
+pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/master.zip#subdirectory=src/python-bidi
+```
+
+Install BittyTax via the ZIP archive:
 ```console
 pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/master.zip
 ```
-
 Alternatively, if you have `git` installed, install using:
-
 ```console
 pip install git+https://github.com/BittyTax/BittyTax
 ```
