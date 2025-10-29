@@ -41,6 +41,8 @@ Once installed, follow the instructions below to either install the [latest pip 
 
 On some Linux distributions, the `pip` command is meant for Python 2 and `pip3` is used for Python 3.
 
+On Ubuntu 24.04 or greater you need to use `pipx`. This installs BittyTax in an isolated environment to avoid conflicts. You may find `pipx` is required on other Linux distributions.
+
 ----
 
 # Step 2: Installing BittyTax
@@ -48,11 +50,10 @@ On some Linux distributions, the `pip` command is meant for Python 2 and `pip3` 
 ## Installing pip release
 This will install the latest official release from [PyPI](https://pypi.org/project/BittyTax/) which has been fully tested, and is recommended for new users.
 
-First install the spoof packages that make installation simple. No package compilation or additional software required.
+First install the spoof `svglib` package that makes installation simple.
 
 ```console
 pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/master.zip#subdirectory=src/svglib
-pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/master.zip#subdirectory=src/python-bidi
 ```
 
 Install the official BittyTax release.
@@ -66,11 +67,10 @@ Once installed correctly all the BittyTax tools (`bittytax`, `bittytax_conv`, `b
 ## Installing "unreleased" version from GitHub
 Installing the "unreleased" version from GitHub, you will be getting all the latest fixes and changes, but may not have been as throughly tested as an official release.
 
-First install the spoof packages that make installation simple.
+First install the spoof `svglib` package that makes installation simple.
 
 ```console
 pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/master.zip#subdirectory=src/svglib
-pip install https://github.com/BittyTax/BittyTax/archive/refs/heads/master.zip#subdirectory=src/python-bidi
 ```
 
 Install BittyTax via the ZIP archive:
