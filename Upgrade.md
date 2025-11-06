@@ -5,24 +5,29 @@ To upgrade to the latest official release:
 pip install --upgrade BittyTax
 ```
 
-Check you have the correct new version (v0.5.2) installed:
+Check you have the correct [version](https://github.com/BittyTax/BittyTax/releases/latest) installed:
 
 ```console
 bittytax --version
 ```
 
 Alternatively you can upgrade to the latest ["unreleased" version from GitHub](https://github.com/BittyTax/BittyTax/wiki/Installation#installing-unreleased-version-from-github).
-# Upgrading from version 0.5.1
+# Upgrading from version 0.5.2 (2023-12-22)
+CoinDesk have deprecated their price API. You will need to remove it from your `bittytax.conf` config file, see ([#318](https://github.com/BittyTax/BittyTax/issues/318)).
+
+All changes are detailed in the [CHANGELOG](https://github.com/BittyTax/BittyTax/blob/master/CHANGELOG.md#version-060-2023-11-05).
+
+# Upgrading from version 0.5.1 (2023-04-04)
 The tax calculations for NFTs have been corrected, they are no longer "same day" pooled, or "same day"/"bed & breakfast" matched. NFT disposals will appear as "Unpooled" in the report. If you have made any NFT disposals, we recommend you re-generate your tax reports to ensure your capital gains tax is correct.
 
 All changes are detailed in the [CHANGELOG](https://github.com/BittyTax/BittyTax/blob/master/CHANGELOG.md#version-052-2023-12-22).
 
-# Upgrading from version 0.5.0
+# Upgrading from version 0.5.0 (2021-11-11)
 The `Lost` transaction type was incorrectly performing the buy-back before the sell, resulting in a loss for only half of the purchase cost. If you have used this transaction type previously we recommend you re-generate your tax reports to ensure the capital gains disposal is for the full cost of the lost asset.
 
 All changes are detailed in the [CHANGELOG](https://github.com/BittyTax/BittyTax/blob/master/CHANGELOG.md#version-051-2023-04-04).
 
-# Upgrading from version 0.4.x
+# Upgrading from version 0.4.x (2020-12-04)
 Below is a list of the important changes to be aware when upgrading to v0.5.x. All changes are detailed in the [CHANGELOG](https://github.com/BittyTax/BittyTax/blob/master/CHANGELOG.md#version-050-beta-2021-11-11).
 
 ## Transaction Notes
