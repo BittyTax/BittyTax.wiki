@@ -16,7 +16,7 @@ Alternatively, if you have `git` installed, install using:
 pip install git+https://github.com/BittyTax/BittyTax@features/usa-tax-rules
 ```
 
-Check the usa version has been installed successfully. It should show version v0.5.3.dev3.
+Check the usa version has been installed successfully. It should show version v0.6.0.1.dev3.
 
 ```console
 pip show BittyTax
