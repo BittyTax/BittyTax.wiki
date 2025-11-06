@@ -7,5 +7,4 @@
 ## Cryptoasset Prices:
 * [Crypto Compare](https://status.cryptocompare.com)
 * [CoinGecko](https://status.coingecko.com)
-* Coinpaprika (not available)
-* CoinDesk BPI (not available)
+* [Coinpaprika](https://status.coinpaprika.com)
