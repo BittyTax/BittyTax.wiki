@@ -48,16 +48,14 @@ You if have some overlaps in your exported trade history, you can use the [dupli
 ## Statements
 The statements export format is not as accurate as others, for example, deposits/withdrawals do not include the transfer fee. Trades are split over multiple rows, making it difficult to reconstruct.
 
-For this reason, the statements format is only used for data which cannot be obtained elsewhere.
-
-This includes:
+For this reason, the statements export should ideally only be used for data which cannot be obtained elsewhere, for example:
 
 * Commissions for referrals
 * Distributions (i.e. Airdrops)
 * Earning/Staking
 * BNB Conversion
 
-All other data in the statements export will be ignored.
+If you cannot get all the different export files and only have statements exports, you can use the [binance_statements_only](https://github.com/BittyTax/BittyTax#binance_statements_only) config parameter. Setting this parameter to `True` will result in the statements exports being used for ALL transaction types.
 
 On the [Transaction History](https://www.binance.com/en/my/wallet/history/all-crypto) page, click the "Generate all statements" link. Then from the pop-up window, select the required Range, and click 'Generate'. The Account and Coin options should be kept as default, which is 'All'.  Statements can only be exported in 3 month ranges.
 
