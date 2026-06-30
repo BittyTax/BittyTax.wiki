@@ -5,6 +5,6 @@
 * [Frankfurter](https://stats.uptimerobot.com/3yoxkuvO2/)
 
 ## Cryptoasset Prices:
-* [Crypto Compare](https://status.cryptocompare.com)
+* [Crypto Compare](https://status.cryptocompare.com) (deprecated)
 * [CoinGecko](https://status.coingecko.com)
 * [Coinpaprika](https://status.coinpaprika.com)
