@@ -8,3 +8,4 @@
 * [Crypto Compare](https://status.cryptocompare.com) (deprecated)
 * [CoinGecko](https://status.coingecko.com)
 * [Coinpaprika](https://status.coinpaprika.com)
+* [CoinStats](https://health.coinstats.app)
